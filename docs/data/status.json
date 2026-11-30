@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T10:29-05:00",
+ "updated": "2026-11-30T10:45-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 994.38,
+ "equity": 996.2,
  "cash": -0.04,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 2,
-   "avg_return_pct": -1.56,
-   "avg_vs_spy_pct": -3.81,
+   "avg_return_pct": -1.28,
+   "avg_vs_spy_pct": -3.65,
    "beat_spy": 1,
-   "dollars": -3.14,
-   "dollars_vs_spy": -7.54
+   "dollars": -2.59,
+   "dollars_vs_spy": -7.22
   }
  },
  "health": {
@@ -68,36 +68,36 @@
   {
    "symbol": "SPY",
    "qty": 1.0981,
-   "market_value": 801.8269,
+   "market_value": 803.0238,
    "avg_entry_price": 728.876,
-   "current_price": 730.22,
-   "unrealized_pl": 1.4758,
-   "unrealized_plpc": 0.0018,
-   "change_today_usd": 2.0863,
+   "current_price": 731.31,
+   "unrealized_pl": 2.6727,
+   "unrealized_plpc": 0.0033,
+   "change_today_usd": 3.2832,
    "name": "S&P 500",
-   "weight": 0.8064
+   "weight": 0.8061
   },
   {
    "symbol": "MU",
    "qty": 0.154,
-   "market_value": 105.0965,
+   "market_value": 105.587,
    "avg_entry_price": 631.684,
-   "current_price": 682.4399,
-   "unrealized_pl": 7.8165,
-   "unrealized_plpc": 0.0804,
-   "change_today_usd": 5.4655,
+   "current_price": 685.625,
+   "unrealized_pl": 8.307,
+   "unrealized_plpc": 0.0854,
+   "change_today_usd": 5.956,
    "name": "Micron",
-   "weight": 0.1057
+   "weight": 0.106
   },
   {
    "symbol": "AMD",
    "qty": 0.2041,
-   "market_value": 87.5007,
+   "market_value": 87.6252,
    "avg_entry_price": 481.504,
-   "current_price": 428.78,
-   "unrealized_pl": -10.7593,
-   "unrealized_plpc": -0.1095,
-   "change_today_usd": 0.8653,
+   "current_price": 429.39,
+   "unrealized_pl": -10.6348,
+   "unrealized_plpc": -0.1082,
+   "change_today_usd": 0.9897,
    "name": "AMD",
    "weight": 0.088
   }
