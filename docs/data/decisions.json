@@ -1027,5 +1027,16 @@
   "holdings_alerts": [
    "ALAB fell about 8%: Marvell's CEO said there is 'no longer a market' for UALink switches, and the chairman's trusts filed preset share sales."
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "time": "15:14",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Today's big drops came from earnings reports, real business damage (Ford) or a chip-sector selloff, and our stocks are already at the 30% limit, so no buys this hour.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
