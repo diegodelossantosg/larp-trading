@@ -20,5 +20,16 @@
   "last": 733.31,
   "spy_last": 740.375,
   "open": true
+ },
+ {
+  "date": "2026-12-02",
+  "source": "news",
+  "symbol": "ALAB",
+  "amount": 98.93,
+  "entry": 202.66,
+  "spy_entry": 740.18,
+  "last": 202.66,
+  "spy_last": 740.18,
+  "open": true
  }
 ]

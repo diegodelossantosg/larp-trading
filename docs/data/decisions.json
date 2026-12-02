@@ -972,5 +972,45 @@
   "plain_summary": "Chip stocks and a few others fell, but the drops were either real business worries, earnings, or a CEO under investigation, so we bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-02",
+  "time": "13:17",
+  "source": "news",
+  "dry_run": false,
+  "orders": [
+   {
+    "symbol": "SPY",
+    "side": "sell",
+    "notional": 98.93,
+    "reason": "funding the buys",
+    "status": "pending_new",
+    "order_id": "3527d036-836b-4390-b3b9-f2bd467d46d3"
+   },
+   {
+    "symbol": "ALAB",
+    "side": "buy",
+    "notional": 98.93,
+    "reason": "A rival's comment hit one future product; today's sales and profits are unchanged.",
+    "status": "pending_new",
+    "order_id": "ed8d3c74-d00d-4384-bc9e-f49baff29226",
+    "hold_days": 10
+   }
+  ],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar"
+  ],
+  "plain_summary": "Nothing important about what we own; one possible buy: Astera Labs, which fell about 10% because a rival's boss criticized one of its future products.",
+  "ideas": [
+   {
+    "symbol": "ALAB",
+    "headline": "2026-12-02 (premarket into midday): Astera Labs falls ~10-12% after Marvell CEO says on Dec 1 earnings call there is 'no longer a market' for dedicated UALink switches; chairman pre-planned share sales also cited",
+    "why_not_priced_in": "This drop is a reaction to one rival's opinion, not to Astera's own results. Astera's current main product line (Scorpio) runs on PCIe and CXL, not UALink. The company is profitable and guides to $730-750M revenue this quarter, and it has never said how much of its forecast relies on UALink switches. Only a future product line is in question, and the chairman's sales were set up in advance. The stock has bounced a little off its intraday low of about -12.7%, and it is liquid and volatile, the kind of name where our tests found drops tend to bounce back.",
+    "plain_reason": "A rival's comment hit one future product; today's sales and profits are unchanged.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
