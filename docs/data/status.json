@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T15:37-05:00",
+ "updated": "2026-12-02T15:53-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1021.23,
+ "equity": 1023.13,
  "cash": -0.03,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 3,
-   "avg_return_pct": 4.67,
-   "avg_vs_spy_pct": 2.28,
+   "avg_return_pct": 5.37,
+   "avg_vs_spy_pct": 3.01,
    "beat_spy": 2,
-   "dollars": 13.64,
-   "dollars_vs_spy": 6.64
+   "dollars": 15.73,
+   "dollars_vs_spy": 8.8
   }
  },
  "health": {
@@ -68,50 +68,50 @@
   {
    "symbol": "SPY",
    "qty": 0.9644,
-   "market_value": 713.6254,
+   "market_value": 713.4807,
    "avg_entry_price": 728.876,
-   "current_price": 739.93,
-   "unrealized_pl": 10.661,
-   "unrealized_plpc": 0.0152,
-   "change_today_usd": 0.8487,
+   "current_price": 739.78,
+   "unrealized_pl": 10.5164,
+   "unrealized_plpc": 0.015,
+   "change_today_usd": 0.704,
    "name": "S&P 500",
-   "weight": 0.6988
+   "weight": 0.6974
   },
   {
    "symbol": "MU",
    "qty": 0.154,
-   "market_value": 111.8048,
+   "market_value": 112.1112,
    "avg_entry_price": 631.684,
-   "current_price": 726.0,
-   "unrealized_pl": 14.5248,
-   "unrealized_plpc": 0.1493,
-   "change_today_usd": -0.8593,
+   "current_price": 727.99,
+   "unrealized_pl": 14.8312,
+   "unrealized_plpc": 0.1525,
+   "change_today_usd": -0.5529,
    "name": "Micron",
-   "weight": 0.1095
+   "weight": 0.1096
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 101.4246,
+   "market_value": 102.7651,
    "avg_entry_price": 204.034,
-   "current_price": 209.2,
-   "unrealized_pl": 2.5046,
-   "unrealized_plpc": 0.0253,
-   "change_today_usd": 2.5046,
+   "current_price": 211.965,
+   "unrealized_pl": 3.8451,
+   "unrealized_plpc": 0.0389,
+   "change_today_usd": 3.8451,
    "name": "",
-   "weight": 0.0993
+   "weight": 0.1004
   },
   {
    "symbol": "AMD",
    "qty": 0.2041,
-   "market_value": 94.4043,
+   "market_value": 94.7982,
    "avg_entry_price": 481.504,
-   "current_price": 462.61,
-   "unrealized_pl": -3.8557,
-   "unrealized_plpc": -0.0392,
-   "change_today_usd": -0.2224,
+   "current_price": 464.54,
+   "unrealized_pl": -3.4618,
+   "unrealized_plpc": -0.0352,
+   "change_today_usd": 0.1714,
    "name": "AMD",
-   "weight": 0.0924
+   "weight": 0.0927
   }
  ]
 }
