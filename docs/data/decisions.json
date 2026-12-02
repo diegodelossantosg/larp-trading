@@ -950,5 +950,16 @@
   "plain_summary": "Chip stocks are falling today and Nvidia faces a congressional spy-scandal probe, but nothing was a clean overreaction worth buying, so no ideas this hour.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-02",
+  "time": "11:19",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Chip stocks fell on real worries (a China export bill and a rival's comments), and earnings caused other drops, so we bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
