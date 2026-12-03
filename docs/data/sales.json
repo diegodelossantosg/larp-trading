@@ -1,18 +1,37 @@
 {
- "updated": "2026-12-02T13:17-05:00",
- "fills_seen": 11,
+ "updated": "2026-12-03T09:37-05:00",
+ "fills_seen": 13,
  "summary": {
-  "sales": 3,
+  "sales": 4,
   "won": 1,
-  "lost": 2,
-  "total_pnl": -2.54,
-  "win_rate": 0.33,
+  "lost": 3,
+  "total_pnl": -3.72,
+  "win_rate": 0.25,
   "avg_win_pct": 1.58,
-  "avg_loss_pct": -2.04,
+  "avg_loss_pct": -1.76,
   "best": "SPY",
   "worst": "SPY"
  },
  "rows": [
+  {
+   "order_id": "fdb4aaa9-374b-47f9-8af1-c5e73007d07b",
+   "date": "2026-12-03",
+   "symbol": "AMD",
+   "name": "AMD",
+   "bought": "2026-11-19",
+   "bought_by": "news",
+   "sold_by": "claude",
+   "days": 14,
+   "shares": 0.2041,
+   "avg_buy_price": 481.5,
+   "sell_price": 475.71,
+   "cost": 98.26,
+   "proceeds": 97.08,
+   "pnl": -1.18,
+   "pnl_pct": -1.2,
+   "full": true,
+   "vs_spy_pct": -3.76
+  },
   {
    "order_id": "3527d036-836b-4390-b3b9-f2bd467d46d3",
    "date": "2026-12-02",
@@ -20,7 +39,7 @@
    "name": "S&P 500",
    "bought": "2026-11-18",
    "bought_by": "claude",
-   "sold_by": "claude",
+   "sold_by": "news",
    "days": 14,
    "shares": 0.1336,
    "avg_buy_price": 728.88,
@@ -30,7 +49,7 @@
    "pnl": 1.54,
    "pnl_pct": 1.58,
    "full": false,
-   "vs_spy_pct": 0.19
+   "vs_spy_pct": 0.39
   },
   {
    "order_id": "1dfc3fc2-a166-4a99-9849-ea1c161514c2",
