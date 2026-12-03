@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T16:03-05:00",
+ "updated": "2026-12-03T15:59-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1033.31,
+ "equity": 1033.94,
  "cash": -0.21,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 3,
-   "avg_return_pct": 7.83,
-   "avg_vs_spy_pct": 5.88,
+   "avg_return_pct": 8.9,
+   "avg_vs_spy_pct": 6.86,
    "beat_spy": 2,
-   "dollars": 22.95,
-   "dollars_vs_spy": 17.23
+   "dollars": 26.09,
+   "dollars_vs_spy": 20.12
   }
  },
  "health": {
@@ -75,31 +75,31 @@
    "unrealized_plpc": 0.0133,
    "change_today_usd": 0.4058,
    "name": "S&P 500",
-   "weight": 0.7847
+   "weight": 0.7842
   },
   {
    "symbol": "MU",
    "qty": 0.154,
-   "market_value": 117.4907,
+   "market_value": 117.671,
    "avg_entry_price": 631.684,
-   "current_price": 762.9214,
-   "unrealized_pl": 20.2107,
-   "unrealized_plpc": 0.2078,
-   "change_today_usd": 6.6854,
+   "current_price": 764.0925,
+   "unrealized_pl": 20.391,
+   "unrealized_plpc": 0.2096,
+   "change_today_usd": 6.8658,
    "name": "Micron",
-   "weight": 0.1137
+   "weight": 0.1138
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 105.2062,
+   "market_value": 105.6619,
    "avg_entry_price": 204.034,
-   "current_price": 217.0,
-   "unrealized_pl": 6.2862,
-   "unrealized_plpc": 0.0635,
-   "change_today_usd": 4.5864,
+   "current_price": 217.94,
+   "unrealized_pl": 6.7419,
+   "unrealized_plpc": 0.0682,
+   "change_today_usd": 5.0421,
    "name": "",
-   "weight": 0.1018
+   "weight": 0.1022
   }
  ]
 }
