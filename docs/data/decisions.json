@@ -1143,5 +1143,16 @@
   "plain_summary": "Today's big drops were caused by earnings, lasting business damage, or a crypto sell-off that is still running, so no buys this hour and no problems with what we own.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-03",
+  "time": "15:47",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Today's big drops came from earnings reports (Salesforce, Snowflake), a crypto sell-off that is still running, or profit-taking after a big rally, so we bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
