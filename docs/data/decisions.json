@@ -1088,5 +1088,16 @@
   "plain_summary": "Today's big drops were from weak forecasts or a crypto encryption scare that may really hurt those businesses, and our stocks had no important news, so no buys.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-03",
+  "time": "10:46",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Software stocks fell after Salesforce's weak forecast and crypto stocks fell on quantum-computing fears; none was a safe overreaction, so we buy nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
