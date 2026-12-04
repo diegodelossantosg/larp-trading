@@ -1,18 +1,37 @@
 {
- "updated": "2026-12-03T09:37-05:00",
- "fills_seen": 13,
+ "updated": "2026-12-04T09:39-05:00",
+ "fills_seen": 15,
  "summary": {
-  "sales": 4,
-  "won": 1,
+  "sales": 5,
+  "won": 2,
   "lost": 3,
-  "total_pnl": -3.72,
-  "win_rate": 0.25,
-  "avg_win_pct": 1.58,
+  "total_pnl": 9.22,
+  "win_rate": 0.4,
+  "avg_win_pct": 7.44,
   "avg_loss_pct": -1.76,
-  "best": "SPY",
+  "best": "MU",
   "worst": "SPY"
  },
  "rows": [
+  {
+   "order_id": "dfe9da8c-98d5-4dca-a91a-f415c85a3bcd",
+   "date": "2026-12-04",
+   "symbol": "MU",
+   "name": "Micron",
+   "bought": "2026-11-20",
+   "bought_by": "news",
+   "sold_by": "claude",
+   "days": 14,
+   "shares": 0.154,
+   "avg_buy_price": 631.68,
+   "sell_price": 715.68,
+   "cost": 97.28,
+   "proceeds": 110.22,
+   "pnl": 12.94,
+   "pnl_pct": 13.3,
+   "full": true,
+   "vs_spy_pct": 6.74
+  },
   {
    "order_id": "fdb4aaa9-374b-47f9-8af1-c5e73007d07b",
    "date": "2026-12-03",
@@ -30,7 +49,7 @@
    "pnl": -1.18,
    "pnl_pct": -1.2,
    "full": true,
-   "vs_spy_pct": -3.76
+   "vs_spy_pct": -4.46
   },
   {
    "order_id": "3527d036-836b-4390-b3b9-f2bd467d46d3",
