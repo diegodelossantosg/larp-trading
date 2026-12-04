@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T14:48-05:00",
+ "updated": "2026-12-04T15:04-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1009.0,
- "cash": 0.01,
+ "equity": 1003.29,
+ "cash": -0.02,
  "performance": {
   "since": "2026-11-18",
   "days_tracked": 10,
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 4,
-   "avg_return_pct": 2.09,
-   "avg_vs_spy_pct": 1.0,
-   "beat_spy": 3,
-   "dollars": 8.12,
-   "dollars_vs_spy": 3.86
+   "avg_return_pct": 1.33,
+   "avg_vs_spy_pct": 0.38,
+   "beat_spy": 2,
+   "dollars": 5.08,
+   "dollars_vs_spy": 1.42
   }
  },
  "health": {
@@ -68,38 +68,38 @@
   {
    "symbol": "SPY",
    "qty": 1.1082,
-   "market_value": 808.5332,
+   "market_value": 805.9732,
    "avg_entry_price": 730.1988,
-   "current_price": 729.57,
-   "unrealized_pl": -0.6968,
-   "unrealized_plpc": -0.0009,
-   "change_today_usd": -10.6501,
+   "current_price": 727.26,
+   "unrealized_pl": -3.2568,
+   "unrealized_plpc": -0.004,
+   "change_today_usd": -13.2101,
    "name": "S&P 500",
-   "weight": 0.8013
+   "weight": 0.8033
   },
   {
    "symbol": "AMD",
    "qty": 0.2224,
-   "market_value": 101.2027,
+   "market_value": 100.2732,
    "avg_entry_price": 453.344,
-   "current_price": 455.11,
-   "unrealized_pl": 0.3927,
-   "unrealized_plpc": 0.0039,
-   "change_today_usd": 0.3927,
+   "current_price": 450.93,
+   "unrealized_pl": -0.5368,
+   "unrealized_plpc": -0.0053,
+   "change_today_usd": -0.5368,
    "name": "AMD",
-   "weight": 0.1003
+   "weight": 0.0999
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 99.2526,
+   "market_value": 97.066,
    "avg_entry_price": 204.034,
-   "current_price": 204.72,
-   "unrealized_pl": 0.3326,
-   "unrealized_plpc": 0.0034,
-   "change_today_usd": -6.196,
+   "current_price": 200.21,
+   "unrealized_pl": -1.854,
+   "unrealized_plpc": -0.0187,
+   "change_today_usd": -8.3826,
    "name": "",
-   "weight": 0.0984
+   "weight": 0.0967
   }
  ]
 }
