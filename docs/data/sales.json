@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-04T09:39-05:00",
- "fills_seen": 15,
+ "updated": "2026-12-04T14:25-05:00",
+ "fills_seen": 17,
  "summary": {
-  "sales": 5,
+  "sales": 6,
   "won": 2,
-  "lost": 3,
-  "total_pnl": 9.22,
-  "win_rate": 0.4,
+  "lost": 4,
+  "total_pnl": 9.08,
+  "win_rate": 0.33,
   "avg_win_pct": 7.44,
-  "avg_loss_pct": -1.76,
+  "avg_loss_pct": -1.36,
   "best": "MU",
   "worst": "SPY"
  },
@@ -30,7 +30,26 @@
    "pnl": 12.94,
    "pnl_pct": 13.3,
    "full": true,
-   "vs_spy_pct": 6.74
+   "vs_spy_pct": 7.59
+  },
+  {
+   "order_id": "b46760a4-9fe4-43d2-9110-324edc30d311",
+   "date": "2026-12-04",
+   "symbol": "SPY",
+   "name": "S&P 500",
+   "bought": "2026-11-18",
+   "bought_by": "claude",
+   "sold_by": "claude",
+   "days": 16,
+   "shares": 0.1381,
+   "avg_buy_price": 730.2,
+   "sell_price": 729.15,
+   "cost": 100.87,
+   "proceeds": 100.73,
+   "pnl": -0.14,
+   "pnl_pct": -0.14,
+   "full": false,
+   "vs_spy_pct": 0.0
   },
   {
    "order_id": "fdb4aaa9-374b-47f9-8af1-c5e73007d07b",
