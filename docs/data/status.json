@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T15:04-05:00",
+ "updated": "2026-12-04T15:20-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1003.29,
- "cash": -0.02,
+ "equity": 1005.04,
+ "cash": 0.01,
  "performance": {
   "since": "2026-11-18",
   "days_tracked": 10,
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 4,
-   "avg_return_pct": 1.33,
-   "avg_vs_spy_pct": 0.38,
-   "beat_spy": 2,
-   "dollars": 5.08,
-   "dollars_vs_spy": 1.42
+   "avg_return_pct": 1.56,
+   "avg_vs_spy_pct": 0.59,
+   "beat_spy": 3,
+   "dollars": 6.01,
+   "dollars_vs_spy": 2.22
   }
  },
  "health": {
@@ -68,38 +68,38 @@
   {
    "symbol": "SPY",
    "qty": 1.1082,
-   "market_value": 805.9732,
+   "market_value": 806.6603,
    "avg_entry_price": 730.1988,
-   "current_price": 727.26,
-   "unrealized_pl": -3.2568,
-   "unrealized_plpc": -0.004,
-   "change_today_usd": -13.2101,
+   "current_price": 727.88,
+   "unrealized_pl": -2.5697,
+   "unrealized_plpc": -0.0032,
+   "change_today_usd": -12.523,
    "name": "S&P 500",
-   "weight": 0.8033
+   "weight": 0.8026
   },
   {
    "symbol": "AMD",
    "qty": 0.2224,
-   "market_value": 100.2732,
+   "market_value": 100.6546,
    "avg_entry_price": 453.344,
-   "current_price": 450.93,
-   "unrealized_pl": -0.5368,
-   "unrealized_plpc": -0.0053,
-   "change_today_usd": -0.5368,
+   "current_price": 452.645,
+   "unrealized_pl": -0.1554,
+   "unrealized_plpc": -0.0015,
+   "change_today_usd": -0.1554,
    "name": "AMD",
-   "weight": 0.0999
+   "weight": 0.1001
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 97.066,
+   "market_value": 97.7109,
    "avg_entry_price": 204.034,
-   "current_price": 200.21,
-   "unrealized_pl": -1.854,
-   "unrealized_plpc": -0.0187,
-   "change_today_usd": -8.3826,
+   "current_price": 201.54,
+   "unrealized_pl": -1.2091,
+   "unrealized_plpc": -0.0122,
+   "change_today_usd": -7.7377,
    "name": "",
-   "weight": 0.0967
+   "weight": 0.0972
   }
  ]
 }
