@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T10:59-05:00",
+ "updated": "2026-12-04T11:15-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1005.79,
+ "equity": 1007.34,
  "cash": 0.09,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 3,
-   "avg_return_pct": 1.33,
-   "avg_vs_spy_pct": -0.16,
+   "avg_return_pct": 1.64,
+   "avg_vs_spy_pct": 0.14,
    "beat_spy": 1,
-   "dollars": 3.79,
-   "dollars_vs_spy": -0.57
+   "dollars": 4.7,
+   "dollars_vs_spy": 0.3
   }
  },
  "health": {
@@ -68,26 +68,26 @@
   {
    "symbol": "SPY",
    "qty": 1.2464,
-   "market_value": 910.5296,
+   "market_value": 910.9659,
    "avg_entry_price": 730.1988,
-   "current_price": 730.54,
-   "unrealized_pl": 0.4253,
-   "unrealized_plpc": 0.0005,
-   "change_today_usd": -10.7687,
+   "current_price": 730.89,
+   "unrealized_pl": 0.8616,
+   "unrealized_plpc": 0.0009,
+   "change_today_usd": -10.3325,
    "name": "S&P 500",
-   "weight": 0.9053
+   "weight": 0.9043
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 95.1728,
+   "market_value": 96.2855,
    "avg_entry_price": 204.034,
-   "current_price": 196.3049,
-   "unrealized_pl": -3.7472,
-   "unrealized_plpc": -0.0379,
-   "change_today_usd": -10.2758,
+   "current_price": 198.6,
+   "unrealized_pl": -2.6345,
+   "unrealized_plpc": -0.0266,
+   "change_today_usd": -9.1631,
    "name": "",
-   "weight": 0.0946
+   "weight": 0.0956
   }
  ]
 }
