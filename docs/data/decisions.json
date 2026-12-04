@@ -1236,5 +1236,45 @@
   "plain_summary": "AI and chip stocks are falling hard today after a report that OpenAI's sales are lagging, but every big drop had a real problem or an earnings date too close, so we bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-04",
+  "time": "14:24",
+  "source": "news",
+  "dry_run": false,
+  "orders": [
+   {
+    "symbol": "SPY",
+    "side": "sell",
+    "notional": 100.73,
+    "reason": "funding the buys",
+    "status": "pending_new",
+    "order_id": "b46760a4-9fe4-43d2-9110-324edc30d311"
+   },
+   {
+    "symbol": "AMD",
+    "side": "buy",
+    "notional": 100.82,
+    "reason": "One customer's sales report scared all chip stocks; AMD's own business hasn't changed.",
+    "status": "pending_new",
+    "order_id": "4d066c73-5614-4169-88e9-12597c7161f5",
+    "hold_days": 10
+   }
+  ],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar"
+  ],
+  "plain_summary": "AI chip stocks fell hard on a report that OpenAI's sales are behind plan, and we're suggesting one buy: AMD, which seems to have dropped too far for its size.",
+  "ideas": [
+   {
+    "symbol": "AMD",
+    "headline": "2026-12-04 (morning): AMD falls about 8-9% after WSJ reports OpenAI's annualized revenue stalled near $50B, about 20% below its internal Q4 plan; AI chip selloff (CNBC 18:34 UTC: Nasdaq -2%).",
+    "why_not_priced_in": "The whole AI sector fell on one secondhand report about a private customer's revenue run rate. AMD's contracts and its guidance (Q4 about $17B, 2027 revenue growth above 80%) are unchanged. The drop is not from AMD's own earnings or guidance. The stock is about 6% below the S&P 500 today and has bounced back from its low of about -9.5%, so it is no longer falling fast. Next earnings are about Feb 2, 2027 (not yet confirmed), far outside the 3-day window. Risks: a lot of our money would ride on AI stocks because we already own ALAB, and if OpenAI really cuts spending, AMD's AI-chip sales would grow more slowly. Excluded: AVGO reports earnings on Dec 9, NVDA has the CEO hearing over chips sent to China, and ORCL has heavy debt and depends heavily on OpenAI.",
+    "plain_reason": "One customer's sales report scared all chip stocks; AMD's own business hasn't changed.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
