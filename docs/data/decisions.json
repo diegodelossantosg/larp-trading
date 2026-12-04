@@ -1192,5 +1192,16 @@
   "final_targets": {
    "SPY": 1.0
   }
+ },
+ {
+  "date": "2026-12-04",
+  "time": "10:17",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "AI stocks are falling on OpenAI sales worries and a reported Nvidia filing delay; the drop may reflect real demand risk and is still going, so no buys this hour.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
