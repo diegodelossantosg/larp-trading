@@ -1214,5 +1214,16 @@
   "plain_summary": "AI stocks, including our Astera Labs, fell on a report that OpenAI's sales missed its forecast; no buys, since Nvidia and Oracle have real risks and the selling hasn't stopped.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-04",
+  "time": "12:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "AI chip stocks fell hard on a report that OpenAI's sales are falling short, but each big faller had a real problem or earnings too soon, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
