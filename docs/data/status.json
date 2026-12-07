@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T09:37-05:00",
+ "updated": "2026-12-07T09:39-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 984.12,
+ "equity": 982.78,
  "cash": -0.01,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 4,
-   "avg_return_pct": -2.45,
-   "avg_vs_spy_pct": -3.17,
+   "avg_return_pct": -5.56,
+   "avg_vs_spy_pct": -5.77,
    "beat_spy": 1,
-   "dollars": -10.01,
-   "dollars_vs_spy": -12.77
+   "dollars": -22.17,
+   "dollars_vs_spy": -22.92
   }
  },
  "health": {
@@ -30,19 +30,19 @@
   "gauges": {
    "fear": {
     "title": "Fear (VIX)",
-    "display": "18.5",
-    "value": 18.46,
-    "change_5d": -8.34,
+    "display": "21.7",
+    "value": 21.67,
+    "change_5d": -2.14,
     "label": "normal",
     "source": "Cboe VIX"
    },
    "rates": {
     "title": "10-year rate",
-    "display": "5.07%",
-    "ten_year_pct": 5.07,
+    "display": "5.08%",
+    "ten_year_pct": 5.08,
     "two_year_pct": 4.86,
-    "curve_10y_minus_2y": 0.21,
-    "ten_year_change_20d_bp": 16,
+    "curve_10y_minus_2y": 0.22,
+    "ten_year_change_20d_bp": 13,
     "label": "normal curve",
     "source": "FRED"
    },
@@ -50,7 +50,7 @@
     "title": "Credit stress",
     "display": "3.48%",
     "value_pct": 3.48,
-    "change_20d": 0.16,
+    "change_20d": 0.0,
     "label": "relaxed",
     "source": "FRED"
    },
@@ -58,48 +58,48 @@
     "title": "ETFs in uptrend",
     "display": "38%",
     "above_200d_pct": 38,
-    "above_50d_pct": 41,
+    "above_50d_pct": 40,
     "label": "weak"
    }
   },
-  "checked": "2026-12-04T14:38"
+  "checked": "2026-12-07T14:39"
  },
  "positions": [
   {
    "symbol": "SPY",
    "qty": 1.1082,
-   "market_value": 802.1609,
+   "market_value": 801.241,
    "avg_entry_price": 730.3636,
-   "current_price": 723.82,
-   "unrealized_pl": -7.2519,
-   "unrealized_plpc": -0.009,
-   "change_today_usd": -4.7211,
+   "current_price": 722.99,
+   "unrealized_pl": -8.1717,
+   "unrealized_plpc": -0.0101,
+   "change_today_usd": -5.6409,
    "name": "S&P 500",
-   "weight": 0.8151
+   "weight": 0.8153
   },
   {
    "symbol": "AMD",
    "qty": 0.2224,
-   "market_value": 93.6177,
+   "market_value": 93.6838,
    "avg_entry_price": 453.344,
-   "current_price": 421.0,
-   "unrealized_pl": -7.1923,
-   "unrealized_plpc": -0.0713,
-   "change_today_usd": -6.7022,
+   "current_price": 421.2974,
+   "unrealized_pl": -7.1262,
+   "unrealized_plpc": -0.0707,
+   "change_today_usd": -6.6361,
    "name": "AMD",
-   "weight": 0.0951
+   "weight": 0.0953
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 88.349,
+   "market_value": 87.8641,
    "avg_entry_price": 204.034,
-   "current_price": 182.23,
-   "unrealized_pl": -10.571,
-   "unrealized_plpc": -0.1069,
-   "change_today_usd": -9.3086,
+   "current_price": 181.23,
+   "unrealized_pl": -11.0559,
+   "unrealized_plpc": -0.1118,
+   "change_today_usd": -9.7934,
    "name": "",
-   "weight": 0.0898
+   "weight": 0.0894
   }
  ]
 }
