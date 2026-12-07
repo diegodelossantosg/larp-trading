@@ -1309,5 +1309,54 @@
   "final_targets": {
    "SPY": 1.0
   }
+ },
+ {
+  "date": "2026-12-07",
+  "time": "10:21",
+  "source": "news",
+  "dry_run": false,
+  "orders": [
+   {
+    "symbol": "SPY",
+    "side": "sell",
+    "notional": 98.61,
+    "reason": "funding the buys",
+    "status": "pending_new",
+    "order_id": "effc97c3-4f17-4ebf-a20f-f9f05ec7a19c"
+   },
+   {
+    "symbol": "DELL",
+    "side": "buy",
+    "notional": 98.61,
+    "reason": "Dell fell with other AI stocks even though its own orders stay at record levels.",
+    "status": "pending_new",
+    "order_id": "9a86baa9-ee7b-4349-8f09-3607954ca0bf",
+    "hold_days": 10
+   }
+  ],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped GEV: already at its size limit"
+  ],
+  "plain_summary": "AI-related stocks are falling hard on worries about AI growth, so I suggested two big, profitable companies (Dell and GE Vernova) that dropped on fear, not on company problems; I skipped Nvidia because of its accounting-control issues.",
+  "ideas": [
+   {
+    "symbol": "DELL",
+    "headline": "2026-12-07 ~09:30 ET: Dell down ~6% (was -10.9% premarket) in AI selloff with no Dell-specific news, triggered by Nvidia's late 10-Q and WSJ report that OpenAI is behind revenue targets",
+    "why_not_priced_in": "There was no Dell news at all. The drop is a sector-wide fear. Dell just reported a record $22B in AI server revenue and a $132B backlog, and the stock is already bouncing from its premarket low. The selloff seems to be pricing in years of lost demand from one sentiment shock, and that hasn't shown up in Dell's orders. Next earnings are around late February, well outside the 10-day hold.",
+    "plain_reason": "Dell fell with other AI stocks even though its own orders stay at record levels.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   },
+   {
+    "symbol": "GEV",
+    "headline": "2026-12-07 pre-market: JPMorgan downgrades GE Vernova to Neutral (target $1,000 to $950); stock down ~5-6% vs S&P amid broad AI selloff",
+    "why_not_priced_in": "The drop comes from an analyst downgrade plus the general AI fear, with no change to the business: no guidance cut and no lost customers. JPMorgan still has a $950 target, well above the current ~$750, and the stock is already about 37% below its high. Our tests found that drops on downgrades and sector scares tend to rebound in big, profitable companies. Next earnings are around late January.",
+    "plain_reason": "One analyst turned cautious, but the power-equipment business itself has not changed.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]

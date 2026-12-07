@@ -44,5 +44,16 @@
   "last": 428.355,
   "spy_last": 723.92,
   "open": true
+ },
+ {
+  "date": "2026-12-07",
+  "source": "news",
+  "symbol": "DELL",
+  "amount": 98.61,
+  "entry": 332.2,
+  "spy_entry": 723.07,
+  "last": 332.2,
+  "spy_last": 723.07,
+  "open": true
  }
 ]
