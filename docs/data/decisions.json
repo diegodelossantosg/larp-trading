@@ -1391,5 +1391,20 @@
   "plain_summary": "Tech and chip stocks fell sharply today, but our stocks are near the 30% limit, so we bought nothing and nothing important hit our holdings.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-07",
+  "time": "14:35",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: Congress's Nvidia China investigation is raising questions about AMD's China sales; no formal AMD probe found, stock down about 6% today."
+  ],
+  "plain_summary": "Chip and tech stocks are falling across the board today; we already hold close to the 30% stock limit, so I bought nothing and flagged one AMD note.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: Congress's Nvidia China investigation is raising questions about AMD's China sales; no formal AMD probe found, stock down about 6% today."
+  ]
  }
 ]
