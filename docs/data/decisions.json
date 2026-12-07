@@ -1406,5 +1406,20 @@
   "holdings_alerts": [
    "AMD: Congress's Nvidia China investigation is raising questions about AMD's China sales; no formal AMD probe found, stock down about 6% today."
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "time": "15:37",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: Congress's China chip questions about Nvidia now reach AMD; no formal probe, and AMD says its data-center chip sales to China were not material."
+  ],
+  "plain_summary": "A broad tech sell-off hit CrowdStrike, Zscaler and Okta, but our stocks are already near the 30% limit, so I'm suggesting no buys; one note on AMD.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: Congress's China chip questions about Nvidia now reach AMD; no formal probe, and AMD says its data-center chip sales to China were not material."
+  ]
  }
 ]
