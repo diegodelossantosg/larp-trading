@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "asset": "SPY",
- "why": "S&P 500 739.18 is above its 200-day average 732.17: idle money in SPY",
+ "why": "S&P 500 728.08 is below its 200-day average 732.42: idle money in SPY (no 2x)",
  "setting": "SPY/SPY"
 }
