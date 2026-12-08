@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T11:19-05:00",
+ "updated": "2026-12-08T11:35-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 978.97,
+ "equity": 979.35,
  "cash": -0.02,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 5,
-   "avg_return_pct": -4.28,
-   "avg_vs_spy_pct": -4.25,
+   "avg_return_pct": -4.13,
+   "avg_vs_spy_pct": -4.05,
    "beat_spy": 2,
-   "dollars": -21.35,
-   "dollars_vs_spy": -21.14
+   "dollars": -20.6,
+   "dollars_vs_spy": -20.16
   }
  },
  "health": {
@@ -68,50 +68,50 @@
   {
    "symbol": "SPY",
    "qty": 0.972,
-   "market_value": 700.1911,
+   "market_value": 699.7252,
    "avg_entry_price": 730.5722,
-   "current_price": 720.3794,
-   "unrealized_pl": -9.9071,
-   "unrealized_plpc": -0.014,
-   "change_today_usd": -0.7393,
+   "current_price": 719.9,
+   "unrealized_pl": -10.3731,
+   "unrealized_plpc": -0.0146,
+   "change_today_usd": -1.2052,
    "name": "S&P 500",
-   "weight": 0.7152
+   "weight": 0.7145
   },
   {
    "symbol": "DELL",
    "qty": 0.2953,
-   "market_value": 98.6682,
+   "market_value": 99.2911,
    "avg_entry_price": 333.86,
-   "current_price": 334.0908,
-   "unrealized_pl": 0.0682,
-   "unrealized_plpc": 0.0007,
-   "change_today_usd": -0.0145,
+   "current_price": 336.2,
+   "unrealized_pl": 0.6911,
+   "unrealized_plpc": 0.007,
+   "change_today_usd": 0.6084,
    "name": "",
-   "weight": 0.1008
+   "weight": 0.1014
   },
   {
    "symbol": "AMD",
    "qty": 0.2224,
-   "market_value": 92.4267,
+   "market_value": 92.4547,
    "avg_entry_price": 453.344,
-   "current_price": 415.6442,
-   "unrealized_pl": -8.3833,
-   "unrealized_plpc": -0.0832,
-   "change_today_usd": -2.901,
+   "current_price": 415.77,
+   "unrealized_pl": -8.3553,
+   "unrealized_plpc": -0.0829,
+   "change_today_usd": -2.873,
    "name": "AMD",
    "weight": 0.0944
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 87.7041,
+   "market_value": 87.8981,
    "avg_entry_price": 204.034,
-   "current_price": 180.9,
-   "unrealized_pl": -11.2159,
-   "unrealized_plpc": -0.1134,
-   "change_today_usd": -2.7683,
+   "current_price": 181.3,
+   "unrealized_pl": -11.0219,
+   "unrealized_plpc": -0.1114,
+   "change_today_usd": -2.5744,
    "name": "",
-   "weight": 0.0896
+   "weight": 0.0898
   }
  ]
 }
