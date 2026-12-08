@@ -1490,5 +1490,28 @@
    }
   ],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-08",
+  "time": "12:16",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped DASH: already at its size limit"
+  ],
+  "plain_summary": "Nothing important happened to our holdings, and DoorDash's roughly 5% drop on a data breach, senators' antitrust letter and a cautious analyst rating looks like an overreaction, so I'm proposing it as one buy.",
+  "ideas": [
+   {
+    "symbol": "DASH",
+    "headline": "2026-12-08 midday: DoorDash falls ~5% vs S&P 500 after Stifel starts it at Hold ($185 target), a breach exposing ~274M customer emails and addresses (disclosed Dec 7), and a Dec 3 letter from 4 Democratic senators asking the DOJ to examine its $17B Instacart deal",
+    "why_not_priced_in": "The stock has fallen for several days on headlines that don't hurt its sales or profits. The breach exposed mostly contact details, not passwords or card numbers. Any fine or lawsuit is likely small for a ~$70B company. The senators sent a letter; there is no DOJ action yet. If the Instacart deal fails, the $1.25B break fee is under 2% of DoorDash's market value, and some investors would welcome DoorDash not paying $17B. The analyst rating is a new Hold, not a real downgrade. The stock is already well below its $239 high and seems to be leveling off around $171-172. No regulator has opened an investigation so far; if one does, this idea is off. Next earnings are expected mid-February 2027 (last year's were Feb 18) but the date isn't announced yet, so it's well outside the 3-day limit.",
+    "plain_reason": "Scary headlines, but people still order food; the business itself isn't hurt.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
