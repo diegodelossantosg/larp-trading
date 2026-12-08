@@ -1467,5 +1467,28 @@
    }
   ],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-08",
+  "time": "11:17",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped DASH: already at its size limit"
+  ],
+  "plain_summary": "Nothing important happened to the stocks we own. DoorDash fell about 5% on a data-breach report and an analyst's neutral rating, which looks like an overreaction, so I suggested one buy.",
+  "ideas": [
+   {
+    "symbol": "DASH",
+    "headline": "2026-12-08 ~11:00 ET: DoorDash is down about 5% (-4.8% vs SPY). Reasons: a data breach exposing about 274M emails and addresses, made public by Have I Been Pwned on Dec 7; a new Stifel 'Hold' rating with a $185 target; and leftover worry about antitrust review of the Instacart deal.",
+    "why_not_priced_in": "Nothing new today changes how DoorDash earns money. The breach was first disclosed in late November. DoorDash says payment details and passwords were not taken and the hole is fixed. Past consumer data breaches have rarely hurt sales for long. The senators' antitrust letter is from Dec 3 and is already known. A new Hold rating is just an analyst opinion. DoorDash is large, profitable and trades heavily. It moves a lot day to day, is down about 22% this year and sits below its 50-day average, which is where our tests found the rebound. The drop seems to have steadied mid-morning around $171. One caution: yesterday it rose about 5% on a drone-delivery deal, so over two days it is roughly flat. Its next earnings should be in mid-February 2027, well outside the 3-day limit, but I could not confirm the exact date.",
+    "plain_reason": "Scary leak and analyst headlines, but DoorDash's delivery business is unchanged.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
