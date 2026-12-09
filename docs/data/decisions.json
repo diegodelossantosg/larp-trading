@@ -1621,5 +1621,16 @@
   "holdings_alerts": [
    "AMD: data center chief Forrest Norrod retires September 2027 and GPU head David Wang in March 2027; it's a planned handover with no guidance change."
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "time": "13:21",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Software and security stocks fell, and Cloudflare dropped on a fake outage rumour, but our stocks already fill the 30% limit, so no buys.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
