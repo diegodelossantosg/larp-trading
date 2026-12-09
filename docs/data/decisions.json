@@ -1595,5 +1595,31 @@
   "plain_summary": "Software stocks fell, but each drop was tied to earnings, a company outlook or a small move in a steady stock, so I bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-09",
+  "time": "12:21",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: data center chief Forrest Norrod retires September 2027 and GPU head David Wang in March 2027; it's a planned handover with no guidance change.",
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped NET: already at its size limit"
+  ],
+  "plain_summary": "Software and security stocks fell today, and Cloudflare dropped about 6% on a fake outage rumor that the company denied, so I suggest Cloudflare as one buy idea.",
+  "ideas": [
+   {
+    "symbol": "NET",
+    "headline": "2026-12-09: Cloudflare falls ~5.8% vs S&P after viral fake outage claims on X; Cloudflare status page says no widespread severe incidents (only a 21-minute Paris data center blip, resolved overnight)",
+    "why_not_priced_in": "The drop comes from an unverified social-media rumor, apparently spread by crypto users unhappy with the CEO's quantum-crypto comments, plus a wide selloff in security and software stocks. Cloudflare's business is unchanged: Q3 revenue was $782.5M, up 39%, and it guided to positive non-GAAP profit for Q4. A false outage rumor does no lasting damage, yet the stock is still down ~6% at midday. Next earnings are only an estimate (around 2027-02-04, unconfirmed), so they are well outside the 3-day window. It is volatile and heavily traded, which fits our rebound test.",
+    "plain_reason": "Stock fell on a fake outage rumor; the company says its service is fine.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": [
+   "AMD: data center chief Forrest Norrod retires September 2027 and GPU head David Wang in March 2027; it's a planned handover with no guidance change."
+  ]
  }
 ]
