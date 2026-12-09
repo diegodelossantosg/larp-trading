@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T15:17-05:00",
+ "updated": "2026-12-09T15:34-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 985.71,
- "cash": -0.0,
+ "equity": 982.32,
+ "cash": -0.02,
  "performance": {
   "since": "2026-11-18",
   "days_tracked": 12,
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 5,
-   "avg_return_pct": -2.58,
-   "avg_vs_spy_pct": -2.43,
+   "avg_return_pct": -2.88,
+   "avg_vs_spy_pct": -2.58,
    "beat_spy": 2,
-   "dollars": -12.89,
-   "dollars_vs_spy": -12.08
+   "dollars": -14.39,
+   "dollars_vs_spy": -12.84
   }
  },
  "health": {
@@ -68,48 +68,48 @@
   {
    "symbol": "SPY",
    "qty": 0.972,
-   "market_value": 698.8893,
+   "market_value": 697.1203,
    "avg_entry_price": 730.5722,
-   "current_price": 719.04,
-   "unrealized_pl": -11.209,
-   "unrealized_plpc": -0.0158,
-   "change_today_usd": -5.1709,
+   "current_price": 717.22,
+   "unrealized_pl": -12.978,
+   "unrealized_plpc": -0.0183,
+   "change_today_usd": -6.9399,
    "name": "S&P 500",
-   "weight": 0.709
+   "weight": 0.7097
   },
   {
    "symbol": "DELL",
    "qty": 0.2953,
-   "market_value": 103.5793,
+   "market_value": 102.8587,
    "avg_entry_price": 333.86,
-   "current_price": 350.72,
-   "unrealized_pl": 4.9793,
-   "unrealized_plpc": 0.0505,
-   "change_today_usd": 2.5783,
+   "current_price": 348.28,
+   "unrealized_pl": 4.2587,
+   "unrealized_plpc": 0.0432,
+   "change_today_usd": 1.8576,
    "name": "",
-   "weight": 0.1051
+   "weight": 0.1047
   },
   {
    "symbol": "AMD",
    "qty": 0.2224,
-   "market_value": 94.5383,
+   "market_value": 93.9446,
    "avg_entry_price": 453.344,
-   "current_price": 425.14,
-   "unrealized_pl": -6.2717,
-   "unrealized_plpc": -0.0622,
-   "change_today_usd": 1.3742,
+   "current_price": 422.47,
+   "unrealized_pl": -6.8654,
+   "unrealized_plpc": -0.0681,
+   "change_today_usd": 0.7805,
    "name": "AMD",
-   "weight": 0.0959
+   "weight": 0.0956
   },
   {
    "symbol": "ALAB",
    "qty": 0.4848,
-   "market_value": 88.7053,
+   "market_value": 88.4168,
    "avg_entry_price": 204.034,
-   "current_price": 182.965,
-   "unrealized_pl": -10.2147,
-   "unrealized_plpc": -0.1033,
-   "change_today_usd": 0.8557,
+   "current_price": 182.37,
+   "unrealized_pl": -10.5032,
+   "unrealized_plpc": -0.1062,
+   "change_today_usd": 0.5672,
    "name": "",
    "weight": 0.09
   }
