@@ -1819,5 +1819,24 @@
    "DELL fell about 8% today (about 13% in two days) on a WSJ report that Nvidia may supply some AI clouds directly, cutting out server makers like Dell.",
    "AMD: a new Hunterbrook article again links AMD firmware to a blacklisted Chinese server maker, raising export-rule risk. The short seller's first report was Nov 19; no official probe yet."
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "time": "13:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f DELL down about 9%: WSJ says Nvidia may keep ownership of AI systems it supplies to regional clouds, cutting out server makers like Dell.",
+   "\u26a0\ufe0f DELL: Nscale, a data-center builder Dell finances, halted construction over money problems; reports also mention Dell expecting PC volumes down 12-15%.",
+   "\u26a0\ufe0f AMD: new Hunterbrook short-seller report links AMD firmware to a blacklisted Chinese server maker (follow-up to November); AMD disputes it."
+  ],
+  "plain_summary": "Dell, which we own, fell about 9% on an Nvidia report and AMD faces a new short-seller report, so I flagged both and bought nothing new.",
+  "ideas": [],
+  "holdings_alerts": [
+   "DELL down about 9%: WSJ says Nvidia may keep ownership of AI systems it supplies to regional clouds, cutting out server makers like Dell.",
+   "DELL: Nscale, a data-center builder Dell finances, halted construction over money problems; reports also mention Dell expecting PC volumes down 12-15%.",
+   "AMD: new Hunterbrook short-seller report links AMD firmware to a blacklisted Chinese server maker (follow-up to November); AMD disputes it."
+  ]
  }
 ]
