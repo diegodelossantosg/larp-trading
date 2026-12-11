@@ -1857,5 +1857,30 @@
    "DELL also hit by reports Nvidia may sell AI systems more directly, bypassing server makers like Dell; unconfirmed, no guidance change yet.",
    "AMD: short-seller Hunterbrook again claims AMD firmware reaches a blacklisted Chinese server maker; AMD denies it, and no regulator has acted."
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "time": "15:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f DELL fell ~10% today: Nvidia may rent chips directly to some clouds, and Nscale, which leases about $2.5B of Dell-financed equipment, paused construction.",
+   "skipped HBAN: heavy volume today (on pace for 5.6x its normal): a sell-off with this much volume usually means serious news, and these lost in our tests"
+  ],
+  "plain_summary": "Dell, which we own, fell about 10% today. Huntington Bank fell about 6% because hackers claim they stole its data, so I suggest buying Huntington on the idea that the drop is too big.",
+  "ideas": [
+   {
+    "symbol": "HBAN",
+    "headline": "Huntington Bancshares falls ~6% vs the S&P 500 after a hacking group claims a 'Tier-1' data breach; the bank is investigating (Dec 10-11, 2026, Bloomberg/News 5)",
+    "why_not_priced_in": "The breach is only a claim, unconfirmed, and the bank says it sees no impact on operations or customer accounts. Even past confirmed bank breaches (like Capital One's in 2019) cost a few hundred million dollars, which is small next to the yearly profits of a large, profitable regional bank. The drop also comes on top of a 9-day losing streak, so it looks like fear piling on rather than a lasting hit to the business. Risk: if the breach is confirmed over the weekend, the price could fall more. Q4 earnings are expected around Jan 21-28, 2027, but no official date is out yet.",
+    "plain_reason": "An unconfirmed hacker claim; a large, profitable bank can absorb even a real breach.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": [
+   "DELL fell ~10% today: Nvidia may rent chips directly to some clouds, and Nscale, which leases about $2.5B of Dell-financed equipment, paused construction."
+  ]
  }
 ]
