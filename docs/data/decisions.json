@@ -1785,5 +1785,22 @@
   "holdings_alerts": [
    "DELL is down about 9% today, after falling about 8% yesterday. Nvidia says it will keep owning some AI systems it supplies to cloud firms, which may bypass server makers like Dell."
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "time": "11:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f DELL fell about 8% today after Nvidia said it will own some AI systems itself, cutting out server makers. Lender Nscale also paused a data center.",
+   "\u26a0\ufe0f AMD: short-seller Hunterbrook (betting AMD falls) says more servers carry AMD firmware like a blacklisted Chinese firm's. AMD denies breaking export rules; no regulator action yet."
+  ],
+  "plain_summary": "I found two problems for stocks we own, Dell and AMD, but no good new buys, because today's big drops come from real business problems (like oil falling) or from riskier companies, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": [
+   "DELL fell about 8% today after Nvidia said it will own some AI systems itself, cutting out server makers. Lender Nscale also paused a data center.",
+   "AMD: short-seller Hunterbrook (betting AMD falls) says more servers carry AMD firmware like a blacklisted Chinese firm's. AMD denies breaking export rules; no regulator action yet."
+  ]
  }
 ]
