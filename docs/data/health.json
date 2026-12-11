@@ -1,40 +1,40 @@
 {
- "mood": "cautious",
- "stress_points": 1,
+ "mood": "stressed",
+ "stress_points": 3,
  "gauges": {
   "fear": {
    "title": "Fear (VIX)",
-   "display": "20.7",
-   "value": 20.73,
-   "change_5d": 2.52,
-   "label": "normal",
+   "display": "26.2",
+   "value": 26.23,
+   "change_5d": 7.77,
+   "label": "nervous",
    "source": "Cboe VIX"
   },
   "rates": {
    "title": "10-year rate",
-   "display": "5.01%",
-   "ten_year_pct": 5.01,
-   "two_year_pct": 4.83,
-   "curve_10y_minus_2y": 0.18,
-   "ten_year_change_20d_bp": 15,
+   "display": "4.92%",
+   "ten_year_pct": 4.92,
+   "two_year_pct": 4.78,
+   "curve_10y_minus_2y": 0.14,
+   "ten_year_change_20d_bp": 4,
    "label": "normal curve",
    "source": "FRED"
   },
   "credit": {
    "title": "Credit stress",
-   "display": "3.60%",
-   "value_pct": 3.6,
-   "change_20d": 0.3,
-   "label": "normal",
+   "display": "3.76%",
+   "value_pct": 3.76,
+   "change_20d": 0.56,
+   "label": "stressed",
    "source": "FRED"
   },
   "breadth": {
    "title": "ETFs in uptrend",
-   "display": "32%",
-   "above_200d_pct": 32,
-   "above_50d_pct": 35,
+   "display": "29%",
+   "above_200d_pct": 29,
+   "above_50d_pct": 28,
    "label": "weak"
   }
  },
- "checked": "2026-12-10T14:39"
+ "checked": "2026-12-11T14:37"
 }
