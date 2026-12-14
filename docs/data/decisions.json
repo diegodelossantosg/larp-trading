@@ -1928,5 +1928,27 @@
    }
   ],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-14",
+  "time": "11:19",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "skipped CMG: heavy volume today (on pace for 2.5x its normal): a sell-off with this much volume usually means serious news, and these lost in our tests"
+  ],
+  "plain_summary": "I checked today's biggest drops and found one likely overreaction (Chipotle falling on an online grill scare); nothing important happened to what we own.",
+  "ideas": [
+   {
+    "symbol": "CMG",
+    "headline": "Chipotle Mexican Grill declines 7% amid questions over plancha grills (Seeking Alpha, 2026-12-14 11:13 UTC; customer backlash and Teflon-sheet safety questions about new two-sided grills in ~2,000 restaurants)",
+    "why_not_priced_in": "Down about 7.9% vs the S&P 500 on a social-media health and taste scare with weak evidence. The FDA says approved non-stick coatings pass almost nothing into food, the only documented risk is overheating, no lab results tie the grills to harm, and the equipment can be adjusted. This is not an earnings report or a guidance change; one outlet blamed AI-kitchen 'sell the news' instead. Neither story damages a big, profitable chain for years. Risks: profit per share has fallen each quarter of 2026, the stock had just hit its highest close since January (so it may still be above its 50-day average), and a lasting drop in visits would mean this is not an overreaction. Next earnings are Feb 2, 2027.",
+    "plain_reason": "Internet scare about new grills; weak evidence, chain stays big and profitable",
+    "next_earnings": "2027-02-02",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
