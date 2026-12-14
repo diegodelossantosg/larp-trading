@@ -1983,5 +1983,28 @@
   "plain_summary": "I checked today's biggest drops (Netflix, Take-Two, Chipotle, Bristol-Myers) and bought nothing, because the stock part of the portfolio is already almost full and nothing important happened to the stocks we own.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-14",
+  "time": "15:19",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped TTWO: already at its size limit"
+  ],
+  "plain_summary": "Nothing important happened to our holdings today. Take-Two fell about 7% more than the market on an unconfirmed rumor that the GTA VI online mode could be delayed, even though the game is selling at record pace, so I suggested it as one buy.",
+  "ideas": [
+   {
+    "symbol": "TTWO",
+    "headline": "2026-12-14 ~15:00 ET: Take-Two falls ~7-8% (to ~$213) on unconfirmed report GTA VI Online may not launch until summer 2027; Seeking Alpha 14:46 UTC 'Take-Two taking a hit despite record-breaking GTA VI debut'",
+    "why_not_priced_in": "The drop comes from an unconfirmed report about when GTA VI's online mode launches, plus general worries about AI. This is a timing rumor, not an earnings report or a guidance change. GTA VI made $3.79B on day one and sold about 60M copies in three weeks, and GTA V Online still brings in money in the meantime. A few months' delay to in-game spending doesn't hurt the franchise for years. This is the stock's biggest one-day drop in a year, about -7% vs SPY, and it already sits below where it started the year. The price was steady through the afternoon, not still falling fast. Next earnings are estimated for Feb 8, 2027, well past 3 trading days (not yet confirmed by the company).",
+    "plain_reason": "Record-selling game; only a rumor about online mode timing, not lost sales.",
+    "next_earnings": "2027-02-08",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
