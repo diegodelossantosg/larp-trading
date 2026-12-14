@@ -1905,5 +1905,28 @@
   "final_targets": {
    "SPY": 1.0
   }
+ },
+ {
+  "date": "2026-12-14",
+  "time": "10:19",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "Nasdaq's earnings calendar was unavailable; used Claude's dates",
+   "skipped EXPE: its next earnings date isn't confirmed"
+  ],
+  "plain_summary": "Nothing important happened to our holdings. Among today's big drops, Expedia's fall after an analyst downgrade looks like an overreaction, so it is the one idea.",
+  "ideas": [
+   {
+    "symbol": "EXPE",
+    "headline": "Jefferies downgrades Expedia to Hold from Buy and cuts its target to $280 from $325 (CNBC/TipRanks movers, 2026-12-14 morning); the stock is about 4.2% behind the S&P 500 today",
+    "why_not_priced_in": "No company news came out, only one analyst's change of opinion, and in our tests downgrade-driven drops tended to bounce back. Expedia is a large, profitable, heavily traded company. Its business did not change today. The drop came on a day when the overall market is rising after a hard week. This is not about an earnings report or a forecast change, and Q4 results are not expected until about February.",
+    "plain_reason": "Only an analyst's opinion changed. The travel business itself is the same as yesterday.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
