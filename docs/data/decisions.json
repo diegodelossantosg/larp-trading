@@ -2084,5 +2084,28 @@
   "plain_summary": "The market is falling, and today's biggest drops were mostly from weak forecasts or earnings (Pfizer, AutoZone) or ongoing selling (Expedia, crypto stocks), so I bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-15",
+  "time": "15:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped EXPE: already at its size limit"
+  ],
+  "plain_summary": "Nothing important happened to what we own; I'm proposing one buy, Expedia, which dropped about 10% over two days after one analyst downgrade.",
+  "ideas": [
+   {
+    "symbol": "EXPE",
+    "headline": "Jefferies cut Expedia from Buy to Hold and lowered its price target from $325 to $280 (Dec 14). The stock fell about 5% that day and another 4-5% on Dec 15 to about $230 (about -4.2% vs SPY today).",
+    "why_not_priced_in": "The drop comes from an analyst's opinion and general AI and slowing-growth fears, not from new company news. Expedia is large and profitable: its last quarter had bookings up 11% and revenue up 12%, and it raised its 2026 revenue outlook. A roughly 10% fall over two sessions on a downgrade is the kind of overreaction our tests found tends to rebound. Risks: the slide may continue and the wider market is weak.",
+    "plain_reason": "One analyst's opinion knocked 10% off a healthy, profitable travel company.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
