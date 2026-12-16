@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T10:46-05:00",
+ "updated": "2026-12-16T11:02-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 956.17,
- "cash": 0.03,
+ "equity": 954.94,
+ "cash": -0.05,
  "performance": {
   "since": "2026-11-18",
   "days_tracked": 16,
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 5,
-   "avg_return_pct": -2.82,
-   "avg_vs_spy_pct": -0.33,
+   "avg_return_pct": -2.9,
+   "avg_vs_spy_pct": -0.38,
    "beat_spy": 3,
-   "dollars": -14.01,
-   "dollars_vs_spy": -1.56
+   "dollars": -14.42,
+   "dollars_vs_spy": -1.8
   }
  },
  "health": {
@@ -64,38 +64,38 @@
   {
    "symbol": "SPY",
    "qty": 1.1109,
-   "market_value": 766.5743,
+   "market_value": 765.9189,
    "avg_entry_price": 725.7769,
-   "current_price": 690.02,
-   "unrealized_pl": -39.724,
-   "unrealized_plpc": -0.0493,
-   "change_today_usd": 1.6109,
+   "current_price": 689.43,
+   "unrealized_pl": -40.3794,
+   "unrealized_plpc": -0.0501,
+   "change_today_usd": 0.9554,
    "name": "S&P 500",
-   "weight": 0.8017
+   "weight": 0.8021
   },
   {
    "symbol": "AMD",
    "qty": 0.2224,
-   "market_value": 97.557,
+   "market_value": 97.0455,
    "avg_entry_price": 453.344,
-   "current_price": 438.715,
-   "unrealized_pl": -3.253,
-   "unrealized_plpc": -0.0323,
-   "change_today_usd": 5.0978,
+   "current_price": 436.415,
+   "unrealized_pl": -3.7645,
+   "unrealized_plpc": -0.0373,
+   "change_today_usd": 4.5864,
    "name": "AMD",
-   "weight": 0.102
+   "weight": 0.1016
   },
   {
    "symbol": "DELL",
    "qty": 0.2953,
-   "market_value": 92.0082,
+   "market_value": 92.0244,
    "avg_entry_price": 333.86,
-   "current_price": 311.54,
-   "unrealized_pl": -6.5918,
-   "unrealized_plpc": -0.0669,
-   "change_today_usd": 3.9102,
+   "current_price": 311.595,
+   "unrealized_pl": -6.5756,
+   "unrealized_plpc": -0.0667,
+   "change_today_usd": 3.9265,
    "name": "",
-   "weight": 0.0962
+   "weight": 0.0964
   }
  ]
 }
