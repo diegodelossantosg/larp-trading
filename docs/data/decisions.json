@@ -2197,5 +2197,16 @@
    }
   ],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-16",
+  "time": "12:16",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Software and crypto stocks fell today, but every drop was either a real business worry, had earnings this week, or is blocked because ideas are switched off, so we bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
