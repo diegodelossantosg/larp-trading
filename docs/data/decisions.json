@@ -2308,5 +2308,28 @@
   "plain_summary": "The market is up 3% and the stocks lagging it had earnings news, no confirmed reason or a scare that is still unfolding, so I bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-17",
+  "time": "13:18",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped SPOT: already at its size limit"
+  ],
+  "plain_summary": "The market is up 3%; Spotify is lagging by about 8% after a reported analyst downgrade, so I'm suggesting one buy, and there's nothing urgent about our holdings.",
+  "ideas": [
+   {
+    "symbol": "SPOT",
+    "headline": "2026-12-17: Spotify down ~3-5% (about -7.8% vs S&P 500) after a reported Wolfe Research downgrade to Peer Perform over its price; one source (MarketBeat), not confirmed elsewhere for today",
+    "why_not_priced_in": "The drop seems to come from an analyst's opinion on price, which I couldn't confirm in a second source, and possibly from money moving into other stocks on a strong day. There's no news of weaker sales, lost customers or a lower outlook. The known risks (a royalty court case in February, Universal selling its Spotify shares) were already public. Our tests found bounce-backs after drops like this in big, profitable, volatile stocks. It was still sliding during the day, so checking again in an hour is reasonable.",
+    "plain_reason": "One analyst downgrade sank a strong, profitable company on a big up day for stocks",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
