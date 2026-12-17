@@ -41,8 +41,8 @@
   "amount": 100.82,
   "entry": 453.08,
   "spy_entry": 729.21,
-  "last": 472.25,
-  "spy_last": 705.0,
+  "last": 480.84,
+  "spy_last": 707.05,
   "open": true
  },
  {
@@ -52,8 +52,8 @@
   "amount": 98.61,
   "entry": 332.2,
   "spy_entry": 723.07,
-  "last": 336.82,
-  "spy_last": 705.0,
+  "last": 345.61,
+  "spy_last": 707.05,
   "open": true
  },
  {
@@ -63,8 +63,8 @@
   "amount": 95.29,
   "entry": 154.25,
   "spy_entry": 688.6,
-  "last": 156.515,
-  "spy_last": 705.0,
+  "last": 156.99,
+  "spy_last": 707.05,
   "open": true
  }
 ]

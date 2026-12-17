@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T09:30-05:00",
+ "updated": "2026-12-17T09:39-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 987.44,
- "cash": -0.19,
+ "equity": 994.63,
+ "cash": -0.06,
  "performance": {
   "since": "2026-11-18",
   "days_tracked": 16,
@@ -17,37 +17,37 @@
  "scorecard": {
   "news": {
    "buys": 6,
-   "avg_return_pct": 0.41,
-   "avg_vs_spy_pct": 1.4,
+   "avg_return_pct": 1.22,
+   "avg_vs_spy_pct": 2.07,
    "beat_spy": 4,
-   "dollars": 2.46,
-   "dollars_vs_spy": 8.51
+   "dollars": 7.27,
+   "dollars_vs_spy": 12.48
   }
  },
  "health": {
   "mood": "stressed",
-  "stress_points": 3,
+  "stress_points": 2,
   "gauges": {
    "fear": {
     "title": "Fear (VIX)",
-    "display": "25.4",
-    "value": 25.4,
-    "change_5d": 3.57,
+    "display": "23.8",
+    "value": 23.77,
+    "change_5d": 3.04,
     "label": "nervous",
     "source": "Cboe VIX"
    },
    "rates": {
     "title": "Bonds (rates)",
-    "display": "+2.0%",
-    "ief_return_20d_pct": 2.03,
-    "label": "yields falling",
+    "display": "+1.1%",
+    "ief_return_20d_pct": 1.08,
+    "label": "stable",
     "source": "IEF 7-10y Treasury ETF, 20-day change"
    },
    "credit": {
     "title": "Credit stress",
-    "display": "-2.3%",
-    "hyg_vs_ief_20d_pct": -2.32,
-    "label": "stressed",
+    "display": "-1.3%",
+    "hyg_vs_ief_20d_pct": -1.25,
+    "label": "normal",
     "source": "high-yield (HYG) vs Treasuries (IEF), 20 days"
    },
    "breadth": {
@@ -58,54 +58,54 @@
     "label": "weak"
    }
   },
-  "checked": "2026-12-16T14:39"
+  "checked": "2026-12-17T14:39"
  },
  "positions": [
   {
    "symbol": "SPY",
    "qty": 0.9727,
-   "market_value": 685.8418,
+   "market_value": 688.2365,
    "avg_entry_price": 725.3363,
-   "current_price": 705.118,
-   "unrealized_pl": -19.6656,
-   "unrealized_plpc": -0.0279,
-   "change_today_usd": 8.7228,
+   "current_price": 707.58,
+   "unrealized_pl": -17.2709,
+   "unrealized_plpc": -0.0245,
+   "change_today_usd": 11.1175,
    "name": "S&P 500",
-   "weight": 0.6946
+   "weight": 0.692
   },
   {
    "symbol": "AMD",
    "qty": 0.2224,
-   "market_value": 105.1031,
+   "market_value": 106.683,
    "avg_entry_price": 453.344,
-   "current_price": 472.65,
-   "unrealized_pl": 4.2931,
-   "unrealized_plpc": 0.0426,
-   "change_today_usd": 4.0471,
+   "current_price": 479.755,
+   "unrealized_pl": 5.873,
+   "unrealized_plpc": 0.0583,
+   "change_today_usd": 5.6271,
    "name": "AMD",
-   "weight": 0.1064
+   "weight": 0.1073
   },
   {
    "symbol": "DELL",
    "qty": 0.2953,
-   "market_value": 100.053,
+   "market_value": 102.4305,
    "avg_entry_price": 333.86,
-   "current_price": 338.78,
-   "unrealized_pl": 1.453,
-   "unrealized_plpc": 0.0147,
-   "change_today_usd": 4.749,
+   "current_price": 346.83,
+   "unrealized_pl": 3.8305,
+   "unrealized_plpc": 0.0389,
+   "change_today_usd": 7.1264,
    "name": "",
-   "weight": 0.1013
+   "weight": 0.103
   },
   {
    "symbol": "CRM",
    "qty": 0.6172,
-   "market_value": 96.6342,
+   "market_value": 97.344,
    "avg_entry_price": 154.366,
-   "current_price": 156.56,
-   "unrealized_pl": 1.3542,
-   "unrealized_plpc": 0.0142,
-   "change_today_usd": -0.1296,
+   "current_price": 157.71,
+   "unrealized_pl": 2.064,
+   "unrealized_plpc": 0.0217,
+   "change_today_usd": 0.5802,
    "name": "Salesforce",
    "weight": 0.0979
   }
