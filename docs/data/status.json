@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T12:17-05:00",
+ "updated": "2026-12-18T12:29-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1022.39,
+ "equity": 1022.78,
  "cash": -0.31,
  "performance": {
   "since": "2026-11-18",
@@ -20,8 +20,8 @@
    "avg_return_pct": 2.09,
    "avg_vs_spy_pct": 1.78,
    "beat_spy": 4,
-   "dollars": 14.53,
-   "dollars_vs_spy": 12.69
+   "dollars": 14.55,
+   "dollars_vs_spy": 12.64
   }
  },
  "health": {
@@ -64,48 +64,48 @@
   {
    "symbol": "SPY",
    "qty": 0.9875,
-   "market_value": 718.5516,
+   "market_value": 718.833,
    "avg_entry_price": 724.1531,
-   "current_price": 727.65,
-   "unrealized_pl": 3.4531,
-   "unrealized_plpc": 0.0048,
-   "change_today_usd": 8.4036,
+   "current_price": 727.935,
+   "unrealized_pl": 3.7346,
+   "unrealized_plpc": 0.0052,
+   "change_today_usd": 8.685,
    "name": "S&P 500",
    "weight": 0.7028
   },
   {
    "symbol": "DELL",
    "qty": 0.2953,
-   "market_value": 104.3679,
+   "market_value": 104.737,
    "avg_entry_price": 333.86,
-   "current_price": 353.39,
-   "unrealized_pl": 5.7679,
-   "unrealized_plpc": 0.0585,
-   "change_today_usd": 1.0721,
+   "current_price": 354.64,
+   "unrealized_pl": 6.137,
+   "unrealized_plpc": 0.0622,
+   "change_today_usd": 1.4412,
    "name": "",
-   "weight": 0.1021
+   "weight": 0.1024
   },
   {
    "symbol": "WDC",
    "qty": 0.2831,
-   "market_value": 102.2035,
+   "market_value": 101.9328,
    "avg_entry_price": 361.09,
-   "current_price": 360.9612,
-   "unrealized_pl": -0.0365,
-   "unrealized_plpc": -0.0004,
-   "change_today_usd": -0.0365,
+   "current_price": 360.005,
+   "unrealized_pl": -0.3072,
+   "unrealized_plpc": -0.003,
+   "change_today_usd": -0.3072,
    "name": "",
-   "weight": 0.1
+   "weight": 0.0997
   },
   {
    "symbol": "CRM",
    "qty": 0.6172,
-   "market_value": 97.5786,
+   "market_value": 97.5848,
    "avg_entry_price": 154.366,
-   "current_price": 158.09,
-   "unrealized_pl": 2.2986,
-   "unrealized_plpc": 0.0241,
-   "change_today_usd": -0.7098,
+   "current_price": 158.1,
+   "unrealized_pl": 2.3048,
+   "unrealized_plpc": 0.0242,
+   "change_today_usd": -0.7036,
    "name": "Salesforce",
    "weight": 0.0954
   }
