@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:41-05:00",
+ "updated": "2026-12-18T09:47-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1011.58,
+ "equity": 1013.47,
  "cash": -0.32,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 6,
-   "avg_return_pct": 2.77,
-   "avg_vs_spy_pct": 2.9,
+   "avg_return_pct": 2.65,
+   "avg_vs_spy_pct": 2.74,
    "beat_spy": 4,
-   "dollars": 16.49,
-   "dollars_vs_spy": 17.49
+   "dollars": 15.75,
+   "dollars_vs_spy": 16.5
   }
  },
  "health": {
@@ -64,38 +64,38 @@
   {
    "symbol": "SPY",
    "qty": 1.128,
-   "market_value": 808.5277,
+   "market_value": 810.4198,
    "avg_entry_price": 724.1531,
-   "current_price": 716.76,
-   "unrealized_pl": -8.3397,
-   "unrealized_plpc": -0.0102,
-   "change_today_usd": -2.6847,
+   "current_price": 718.4373,
+   "unrealized_pl": -6.4476,
+   "unrealized_plpc": -0.0079,
+   "change_today_usd": -0.7927,
    "name": "S&P 500",
-   "weight": 0.7993
+   "weight": 0.7996
   },
   {
    "symbol": "DELL",
    "qty": 0.2953,
-   "market_value": 104.7134,
+   "market_value": 104.6197,
    "avg_entry_price": 333.86,
-   "current_price": 354.56,
-   "unrealized_pl": 6.1134,
-   "unrealized_plpc": 0.062,
-   "change_today_usd": 1.4176,
+   "current_price": 354.2426,
+   "unrealized_pl": 6.0197,
+   "unrealized_plpc": 0.0611,
+   "change_today_usd": 1.3239,
    "name": "",
-   "weight": 0.1035
+   "weight": 0.1032
   },
   {
    "symbol": "CRM",
    "qty": 0.6172,
-   "market_value": 98.6618,
+   "market_value": 98.7513,
    "avg_entry_price": 154.366,
-   "current_price": 159.845,
-   "unrealized_pl": 3.3818,
-   "unrealized_plpc": 0.0355,
-   "change_today_usd": 0.3734,
+   "current_price": 159.99,
+   "unrealized_pl": 3.4713,
+   "unrealized_plpc": 0.0364,
+   "change_today_usd": 0.4629,
    "name": "Salesforce",
-   "weight": 0.0975
+   "weight": 0.0974
   }
  ]
 }

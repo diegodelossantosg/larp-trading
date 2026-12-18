@@ -41,10 +41,9 @@
   "amount": 100.82,
   "entry": 453.08,
   "spy_entry": 729.21,
-  "last": 503.5,
-  "spy_last": 717.26,
-  "open": false,
-  "closed_date": "2026-12-18"
+  "last": 499.46,
+  "spy_last": 716.69,
+  "open": true
  },
  {
   "date": "2026-12-07",
@@ -53,8 +52,8 @@
   "amount": 98.61,
   "entry": 332.2,
   "spy_entry": 723.07,
-  "last": 353.87,
-  "spy_last": 717.26,
+  "last": 353.855,
+  "spy_last": 718.43,
   "open": true
  },
  {
@@ -64,8 +63,8 @@
   "amount": 95.29,
   "entry": 154.25,
   "spy_entry": 688.6,
-  "last": 159.79,
-  "spy_last": 717.26,
+  "last": 160.045,
+  "spy_last": 718.43,
   "open": true
  }
 ]
