@@ -66,5 +66,16 @@
   "last": 158.12,
   "spy_last": 727.85,
   "open": true
+ },
+ {
+  "date": "2026-12-18",
+  "source": "news",
+  "symbol": "WDC",
+  "amount": 102.25,
+  "entry": 360.97,
+  "spy_entry": 727.64,
+  "last": 360.97,
+  "spy_last": 727.64,
+  "open": true
  }
 ]
