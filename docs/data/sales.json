@@ -1,18 +1,37 @@
 {
- "updated": "2026-12-18T12:17-05:00",
- "fills_seen": 27,
+ "updated": "2026-12-21T09:42-05:00",
+ "fills_seen": 29,
  "summary": {
-  "sales": 11,
-  "won": 4,
+  "sales": 12,
+  "won": 5,
   "lost": 7,
-  "total_pnl": 11.18,
-  "win_rate": 0.36,
-  "avg_win_pct": 6.38,
+  "total_pnl": 17.01,
+  "win_rate": 0.42,
+  "avg_win_pct": 6.29,
   "avg_loss_pct": -2.02,
   "best": "MU",
   "worst": "SPY"
  },
  "rows": [
+  {
+   "order_id": "8f37a635-d573-4bc8-b2d5-f6eda653c7b9",
+   "date": "2026-12-21",
+   "symbol": "DELL",
+   "name": "",
+   "bought": "2026-12-07",
+   "bought_by": "news",
+   "sold_by": "claude",
+   "days": 14,
+   "shares": 0.2953,
+   "avg_buy_price": 333.86,
+   "sell_price": 353.58,
+   "cost": 98.6,
+   "proceeds": 104.43,
+   "pnl": 5.83,
+   "pnl_pct": 5.91,
+   "full": true,
+   "vs_spy_pct": 4.31
+  },
   {
    "order_id": "14a2b590-3607-45c2-b968-81981b6f4a7d",
    "date": "2026-12-18",
@@ -30,7 +49,7 @@
    "pnl": 10.29,
    "pnl_pct": 10.2,
    "full": true,
-   "vs_spy_pct": 9.94
+   "vs_spy_pct": 9.97
   },
   {
    "order_id": "84483ac8-958f-4629-8b77-3111b87838be",
@@ -39,7 +58,7 @@
    "name": "S&P 500",
    "bought": "2026-11-18",
    "bought_by": "claude",
-   "sold_by": "claude",
+   "sold_by": "news",
    "days": 30,
    "shares": 0.1405,
    "avg_buy_price": 724.25,
@@ -49,7 +68,7 @@
    "pnl": 0.47,
    "pnl_pct": 0.46,
    "full": false,
-   "vs_spy_pct": 0.5
+   "vs_spy_pct": 0.52
   },
   {
    "order_id": "1637d07f-e7a1-47e9-8543-51f14bc833ea",
