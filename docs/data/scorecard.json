@@ -78,5 +78,16 @@
   "last": 342.8,
   "spy_last": 726.535,
   "open": true
+ },
+ {
+  "date": "2026-12-22",
+  "source": "news",
+  "symbol": "AMD",
+  "amount": 101.62,
+  "entry": 468.74,
+  "spy_entry": 728.14,
+  "last": 468.74,
+  "spy_last": 728.14,
+  "open": true
  }
 ]

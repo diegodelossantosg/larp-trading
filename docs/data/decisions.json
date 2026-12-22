@@ -2614,5 +2614,45 @@
   "final_targets": {
    "SPY": 1.0
   }
+ },
+ {
+  "date": "2026-12-22",
+  "time": "10:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [
+   {
+    "symbol": "SPY",
+    "side": "sell",
+    "notional": 101.62,
+    "reason": "funding the buys",
+    "status": "pending_new",
+    "order_id": "beeaa059-1295-490f-b41f-c70a71d7b92c"
+   },
+   {
+    "symbol": "AMD",
+    "side": "buy",
+    "notional": 101.62,
+    "reason": "New China chip rules mostly hit products AMD barely sells there; the drop looks too big.",
+    "status": "pending_new",
+    "order_id": "deab63e8-98fa-48fc-9894-410432a5bfbc",
+    "hold_days": 10
+   }
+  ],
+  "notes": [
+   "earnings dates checked on Nasdaq's calendar"
+  ],
+  "plain_summary": "Chip stocks fell after Congress passed a tougher China chip-export bill; AMD's drop looks bigger than its real exposure, so it is one buy idea, and nothing needs your attention in what we own.",
+  "ideas": [
+   {
+    "symbol": "AMD",
+    "headline": "2026-12-22 15:04 UTC (CNBC): Chip stocks fall after House passes bill tightening AI export controls; AMD down about 7% (-6.7% vs S&P 500)",
+    "why_not_priced_in": "The House passed the Export Controls Modernization Act 331-0 and sent it to Trump. It blocks sales of top AI chips to China and tightens rules on chipmaking tools. AMD's finance chief calls its China data-center GPU sales 'not material'. Most of its 22% China-billed revenue is PCs, consoles and CPUs, which the bill doesn't touch. The business is healthy: Q3 revenue rose 45% to a record $13.4B, with about $17B guided for Q4. This is a sector-wide policy scare, not an earnings or guidance drop. Toolmakers like LRCX face a real China hit, so I skipped them. Risks: AMD rose about 18% last week, so it may sit above its 50-day average, and in the first hour it may still be sliding. Next earnings are expected around 2027-02-02 but not confirmed.",
+    "plain_reason": "New China chip rules mostly hit products AMD barely sells there; the drop looks too big.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": []
  }
 ]
