@@ -2714,5 +2714,31 @@
   "holdings_alerts": [
    "AMD: Congress passed new limits on selling advanced chips and chipmaking tools to China, which could hurt AMD's China sales; chip stocks fell today."
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "time": "14:52",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: Congress unanimously passed a chip export bill aimed at China. It awaits Trump's signature, China threatens to retaliate, and AMD's China sales could suffer.",
+   "earnings dates checked on Nasdaq's calendar",
+   "skipped SNPS: already at its size limit"
+  ],
+  "plain_summary": "Chip stocks fell after Congress passed a bill limiting chip exports to China, so I flagged the risk to our AMD shares and picked Synopsys as one possible buy. Our stocks already fill about 29% of the 30% stock limit, so the system may not be able to buy it.",
+  "ideas": [
+   {
+    "symbol": "SNPS",
+    "headline": "2026-12-22 ~10:30-14:00 ET: Synopsys down about 7-10% (-9% vs S&P 500) as chip stocks slide after Congress passes the China export bill (Export Controls Modernization Act / MATCH Act)",
+    "why_not_priced_in": "The fall came with the whole chip sector, and Synopsys had no news of its own. Reports say the bill targets AI chips and chipmaking machines, not the design software Synopsys sells. China is 13% or less of its sales. Synopsys reported earnings on Dec 8 and gave first-quarter targets, so nothing about its business changed today. StoneX called the Cadence/Synopsys selloff a possible overreaction. The drop is within the 3-10% range we prefer. Risk: the US could add design software to export rules later, as it briefly did in 2025.",
+    "plain_reason": "A strong software company was sold off with chipmakers, though the new law mostly misses it.",
+    "next_earnings": "unknown",
+    "idea_type": "overreaction"
+   }
+  ],
+  "holdings_alerts": [
+   "AMD: Congress unanimously passed a chip export bill aimed at China. It awaits Trump's signature, China threatens to retaliate, and AMD's China sales could suffer."
+  ]
  }
 ]
