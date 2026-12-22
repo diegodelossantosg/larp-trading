@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T09:55-05:00",
+ "updated": "2026-12-22T10:11-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1014.75,
+ "equity": 1013.72,
  "cash": -0.4,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 7,
-   "avg_return_pct": 1.45,
-   "avg_vs_spy_pct": 0.86,
+   "avg_return_pct": 1.37,
+   "avg_vs_spy_pct": 0.78,
    "beat_spy": 4,
-   "dollars": 10.11,
-   "dollars_vs_spy": 6.23
+   "dollars": 9.49,
+   "dollars_vs_spy": 5.64
   }
  },
  "health": {
@@ -64,38 +64,38 @@
   {
    "symbol": "SPY",
    "qty": 1.1305,
-   "market_value": 821.548,
+   "market_value": 821.2654,
    "avg_entry_price": 724.3607,
-   "current_price": 726.69,
-   "unrealized_pl": 2.6333,
-   "unrealized_plpc": 0.0032,
-   "change_today_usd": -5.4153,
+   "current_price": 726.44,
+   "unrealized_pl": 2.3507,
+   "unrealized_plpc": 0.0029,
+   "change_today_usd": -5.6979,
    "name": "S&P 500",
-   "weight": 0.8096
+   "weight": 0.8102
   },
   {
    "symbol": "WDC",
    "qty": 0.2831,
-   "market_value": 98.1104,
+   "market_value": 96.9891,
    "avg_entry_price": 361.09,
-   "current_price": 346.505,
-   "unrealized_pl": -4.1296,
-   "unrealized_plpc": -0.0404,
-   "change_today_usd": -5.6473,
+   "current_price": 342.545,
+   "unrealized_pl": -5.2509,
+   "unrealized_plpc": -0.0514,
+   "change_today_usd": -6.7685,
    "name": "",
-   "weight": 0.0967
+   "weight": 0.0957
   },
   {
    "symbol": "CRM",
    "qty": 0.6172,
-   "market_value": 95.4923,
+   "market_value": 95.8627,
    "avg_entry_price": 154.366,
-   "current_price": 154.71,
-   "unrealized_pl": 0.2123,
-   "unrealized_plpc": 0.0022,
-   "change_today_usd": -0.395,
+   "current_price": 155.31,
+   "unrealized_pl": 0.5827,
+   "unrealized_plpc": 0.0061,
+   "change_today_usd": -0.0247,
    "name": "Salesforce",
-   "weight": 0.0941
+   "weight": 0.0946
   }
  ]
 }
