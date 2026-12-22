@@ -2654,5 +2654,20 @@
    }
   ],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-22",
+  "time": "11:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: the House unanimously passed new limits on selling advanced chips to China; chip stocks are falling today, and the Senate has backed similar rules."
+  ],
+  "plain_summary": "Chip stocks fell after the House passed a bill tightening AI chip export rules; I flagged it for our AMD shares and bought nothing, since our stocks already fill the 30% limit.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: the House unanimously passed new limits on selling advanced chips to China; chip stocks are falling today, and the Senate has backed similar rules."
+  ]
  }
 ]
