@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T09:39-05:00",
+ "updated": "2026-12-22T09:43-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1016.96,
+ "equity": 1016.33,
  "cash": -0.4,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 7,
-   "avg_return_pct": 1.6,
-   "avg_vs_spy_pct": 0.96,
+   "avg_return_pct": 1.63,
+   "avg_vs_spy_pct": 1.0,
    "beat_spy": 4,
-   "dollars": 11.15,
-   "dollars_vs_spy": 6.99
+   "dollars": 11.31,
+   "dollars_vs_spy": 7.21
   }
  },
  "health": {
@@ -30,72 +30,72 @@
   "gauges": {
    "fear": {
     "title": "Fear (VIX)",
-    "display": "17.4",
-    "value": 17.39,
-    "change_5d": -5.86,
+    "display": "17.0",
+    "value": 17.0,
+    "change_5d": -7.61,
     "label": "normal",
     "source": "Cboe VIX"
    },
    "rates": {
     "title": "Bonds (rates)",
     "display": "-0.3%",
-    "ief_return_20d_pct": -0.33,
+    "ief_return_20d_pct": -0.25,
     "label": "stable",
     "source": "IEF 7-10y Treasury ETF, 20-day change"
    },
    "credit": {
     "title": "Credit stress",
-    "display": "+1.0%",
-    "hyg_vs_ief_20d_pct": 0.99,
+    "display": "+0.8%",
+    "hyg_vs_ief_20d_pct": 0.77,
     "label": "relaxed",
     "source": "high-yield (HYG) vs Treasuries (IEF), 20 days"
    },
    "breadth": {
     "title": "ETFs in uptrend",
-    "display": "29%",
-    "above_200d_pct": 29,
-    "above_50d_pct": 26,
+    "display": "28%",
+    "above_200d_pct": 28,
+    "above_50d_pct": 25,
     "label": "weak"
    }
   },
-  "checked": "2026-12-21T14:42"
+  "checked": "2026-12-22T14:43"
  },
  "positions": [
   {
    "symbol": "SPY",
    "qty": 1.1305,
-   "market_value": 822.6673,
+   "market_value": 822.249,
    "avg_entry_price": 724.3607,
-   "current_price": 727.68,
-   "unrealized_pl": 3.7526,
-   "unrealized_plpc": 0.0046,
-   "change_today_usd": -4.296,
+   "current_price": 727.31,
+   "unrealized_pl": 3.3343,
+   "unrealized_plpc": 0.0041,
+   "change_today_usd": -4.7143,
    "name": "S&P 500",
-   "weight": 0.8089
+   "weight": 0.809
   },
   {
    "symbol": "WDC",
    "qty": 0.2831,
-   "market_value": 98.906,
+   "market_value": 98.4119,
    "avg_entry_price": 361.09,
-   "current_price": 349.315,
-   "unrealized_pl": -3.334,
-   "unrealized_plpc": -0.0326,
-   "change_today_usd": -4.8517,
+   "current_price": 347.57,
+   "unrealized_pl": -3.8281,
+   "unrealized_plpc": -0.0374,
+   "change_today_usd": -5.3457,
    "name": "",
-   "weight": 0.0973
+   "weight": 0.0968
   },
   {
    "symbol": "CRM",
    "qty": 0.6172,
-   "market_value": 95.7824,
+   "market_value": 96.0741,
    "avg_entry_price": 154.366,
-   "current_price": 155.18,
-   "unrealized_pl": 0.5024,
-   "unrealized_plpc": 0.0053,
-   "change_today_usd": -0.1049,
+   "current_price": 155.6525,
+   "unrealized_pl": 0.7941,
+   "unrealized_plpc": 0.0083,
+   "change_today_usd": 0.1867,
    "name": "Salesforce",
-   "weight": 0.0942
+   "weight": 0.0945
   }
  ]
 }
