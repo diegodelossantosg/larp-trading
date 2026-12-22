@@ -2740,5 +2740,16 @@
   "holdings_alerts": [
    "AMD: Congress unanimously passed a chip export bill aimed at China. It awaits Trump's signature, China threatens to retaliate, and AMD's China sales could suffer."
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "time": "15:53",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Chip-design stocks Cadence and Synopsys fell 10\u201313% after Congress passed a bill limiting chip exports to China. That could really hurt their China sales, they were still falling at the close, and Cadence fell more than our 10% limit, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
