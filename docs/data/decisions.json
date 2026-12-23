@@ -2826,5 +2826,20 @@
   "holdings_alerts": [
    "AMD, WDC: chip export bill awaits Trump's signature or veto; China now reportedly weighs a rare-earth export ban in retaliation, raising trade-war risk."
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "time": "14:15",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: Congress passed broad chip export limits on China (331-0, Dec 21), which AMD lobbied against; the bill now waits for Trump's signature."
+  ],
+  "plain_summary": "Nothing worth buying today (and new ideas are switched off), but owners should know about new US chip export curbs that could affect AMD.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: Congress passed broad chip export limits on China (331-0, Dec 21), which AMD lobbied against; the bill now waits for Trump's signature."
+  ]
  }
 ]
