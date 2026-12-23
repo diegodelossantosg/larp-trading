@@ -2811,5 +2811,20 @@
   "holdings_alerts": [
    "AMD: Congress passed a bill tightening AI chip sales to China. Trump says 'we'll see' about signing it, and China threatens to curb rare-earth exports."
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "time": "13:16",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD, WDC: chip export bill awaits Trump's signature or veto; China now reportedly weighs a rare-earth export ban in retaliation, raising trade-war risk."
+  ],
+  "plain_summary": "A few stocks fell a little today, but none was a strong, profitable company hit by a clear overreaction, so we buy nothing this hour.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD, WDC: chip export bill awaits Trump's signature or veto; China now reportedly weighs a rare-earth export ban in retaliation, raising trade-war risk."
+  ]
  }
 ]
