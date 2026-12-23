@@ -2841,5 +2841,16 @@
   "holdings_alerts": [
    "AMD: Congress passed broad chip export limits on China (331-0, Dec 21), which AMD lobbied against; the bill now waits for Trump's signature."
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "time": "14:31",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Today's biggest fallers had no clear news, and the bigger drops were companies that don't make a profit yet, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
