@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T13:02-05:00",
+ "updated": "2026-12-23T13:18-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1023.78,
+ "equity": 1024.17,
  "cash": -0.41,
  "performance": {
   "since": "2026-11-18",
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 8,
-   "avg_return_pct": 1.77,
-   "avg_vs_spy_pct": 1.03,
+   "avg_return_pct": 1.78,
+   "avg_vs_spy_pct": 1.02,
    "beat_spy": 5,
-   "dollars": 14.25,
-   "dollars_vs_spy": 8.58
+   "dollars": 14.33,
+   "dollars_vs_spy": 8.5
   }
  },
  "health": {
@@ -64,38 +64,38 @@
   {
    "symbol": "SPY",
    "qty": 0.991,
-   "market_value": 724.796,
+   "market_value": 725.1914,
    "avg_entry_price": 723.7247,
-   "current_price": 731.41,
-   "unrealized_pl": 7.6158,
-   "unrealized_plpc": 0.0106,
-   "change_today_usd": 2.6855,
+   "current_price": 731.809,
+   "unrealized_pl": 8.0112,
+   "unrealized_plpc": 0.0112,
+   "change_today_usd": 3.0809,
    "name": "S&P 500",
-   "weight": 0.708
+   "weight": 0.7081
   },
   {
    "symbol": "AMD",
    "qty": 0.2169,
-   "market_value": 103.4466,
+   "market_value": 103.6614,
    "avg_entry_price": 468.482,
-   "current_price": 476.95,
-   "unrealized_pl": 1.8366,
-   "unrealized_plpc": 0.0181,
-   "change_today_usd": 0.2841,
+   "current_price": 477.94,
+   "unrealized_pl": 2.0514,
+   "unrealized_plpc": 0.0202,
+   "change_today_usd": 0.4989,
    "name": "AMD",
-   "weight": 0.101
+   "weight": 0.1012
   },
   {
    "symbol": "WDC",
    "qty": 0.2831,
-   "market_value": 101.1683,
+   "market_value": 100.9404,
    "avg_entry_price": 361.09,
-   "current_price": 357.305,
-   "unrealized_pl": -1.0717,
-   "unrealized_plpc": -0.0105,
-   "change_today_usd": 1.6436,
+   "current_price": 356.5,
+   "unrealized_pl": -1.2996,
+   "unrealized_plpc": -0.0127,
+   "change_today_usd": 1.4157,
    "name": "",
-   "weight": 0.0988
+   "weight": 0.0986
   },
   {
    "symbol": "CRM",
@@ -107,7 +107,7 @@
    "unrealized_plpc": -0.0052,
    "change_today_usd": -0.6975,
    "name": "Salesforce",
-   "weight": 0.0926
+   "weight": 0.0925
   }
  ]
 }
