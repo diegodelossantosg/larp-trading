@@ -2796,5 +2796,20 @@
   "plain_summary": "Stocks dipped broadly on hot inflation news and higher bond rates, but no strong company had a clear overreaction drop, so we bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-23",
+  "time": "12:16",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: Congress passed a bill tightening AI chip sales to China. Trump says 'we'll see' about signing it, and China threatens to curb rare-earth exports."
+  ],
+  "plain_summary": "Today's drops were small or had real business causes, so we're not buying anything; one news item matters for our AMD shares.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: Congress passed a bill tightening AI chip sales to China. Trump says 'we'll see' about signing it, and China threatens to curb rare-earth exports."
+  ]
  }
 ]
