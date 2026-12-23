@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T13:34-05:00",
+ "updated": "2026-12-23T13:51-05:00",
  "mode": "paper",
  "capital": 1000.0,
  "spy_start": 728.876,
  "idle_asset": "SPY",
  "model": "opus",
- "equity": 1025.23,
- "cash": -0.41,
+ "equity": 1025.66,
+ "cash": -0.43,
  "performance": {
   "since": "2026-11-18",
   "days_tracked": 20,
@@ -17,11 +17,11 @@
  "scorecard": {
   "news": {
    "buys": 8,
-   "avg_return_pct": 1.82,
-   "avg_vs_spy_pct": 1.01,
+   "avg_return_pct": 1.84,
+   "avg_vs_spy_pct": 1.02,
    "beat_spy": 5,
-   "dollars": 14.6,
-   "dollars_vs_spy": 8.46
+   "dollars": 14.77,
+   "dollars_vs_spy": 8.49
   }
  },
  "health": {
@@ -64,50 +64,50 @@
   {
    "symbol": "SPY",
    "qty": 0.991,
-   "market_value": 725.9192,
+   "market_value": 726.2478,
    "avg_entry_price": 723.7247,
-   "current_price": 732.5434,
-   "unrealized_pl": 8.7389,
-   "unrealized_plpc": 0.0122,
-   "change_today_usd": 3.8086,
+   "current_price": 732.875,
+   "unrealized_pl": 9.0675,
+   "unrealized_plpc": 0.0126,
+   "change_today_usd": 4.1372,
    "name": "S&P 500",
    "weight": 0.7081
   },
   {
    "symbol": "AMD",
    "qty": 0.2169,
-   "market_value": 103.7546,
+   "market_value": 103.6038,
    "avg_entry_price": 468.482,
-   "current_price": 478.37,
-   "unrealized_pl": 2.1446,
-   "unrealized_plpc": 0.0211,
-   "change_today_usd": 0.5921,
+   "current_price": 477.6748,
+   "unrealized_pl": 1.9938,
+   "unrealized_plpc": 0.0196,
+   "change_today_usd": 0.4413,
    "name": "AMD",
-   "weight": 0.1012
+   "weight": 0.101
   },
   {
    "symbol": "WDC",
    "qty": 0.2831,
-   "market_value": 101.1103,
+   "market_value": 101.0607,
    "avg_entry_price": 361.09,
-   "current_price": 357.1,
-   "unrealized_pl": -1.1297,
-   "unrealized_plpc": -0.0111,
-   "change_today_usd": 1.5856,
+   "current_price": 356.925,
+   "unrealized_pl": -1.1793,
+   "unrealized_plpc": -0.0115,
+   "change_today_usd": 1.536,
    "name": "",
-   "weight": 0.0986
+   "weight": 0.0985
   },
   {
    "symbol": "CRM",
    "qty": 0.6172,
-   "market_value": 94.8566,
+   "market_value": 95.1776,
    "avg_entry_price": 154.366,
-   "current_price": 153.68,
-   "unrealized_pl": -0.4234,
-   "unrealized_plpc": -0.0044,
-   "change_today_usd": -0.6234,
+   "current_price": 154.2001,
+   "unrealized_pl": -0.1024,
+   "unrealized_plpc": -0.0011,
+   "change_today_usd": -0.3024,
    "name": "Salesforce",
-   "weight": 0.0925
+   "weight": 0.0928
   }
  ]
 }
