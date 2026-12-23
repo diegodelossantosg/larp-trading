@@ -2852,5 +2852,16 @@
   "plain_summary": "Today's biggest fallers had no clear news, and the bigger drops were companies that don't make a profit yet, so I bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-23",
+  "time": "15:30",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Quiet holiday-week session: no real news on our holdings, and today's small drops (Expedia, MACOM, IonQ) have no clear cause, so no buys.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
