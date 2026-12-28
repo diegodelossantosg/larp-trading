@@ -2987,5 +2987,16 @@
   "holdings_alerts": [
    "AMD: Trump let a new chip export law pass without signing it. From January 1 it tightens limits on selling advanced AI chips to China. Shares fell about 2-3% today."
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:14",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Today's drops are mostly crypto, chip-export and speculative stocks, and each one has a real business problem behind it, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
