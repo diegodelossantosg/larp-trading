@@ -2957,5 +2957,20 @@
   "holdings_alerts": [
    "AMD: China chip export bill becomes law Jan 1 without Trump's signature, banning advanced-chip licenses to China; AMD shares slipped on the news."
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "time": "11:16",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: new chip-export law takes effect Jan 1, 2027 unless vetoed (Trump won't sign but will allow it), writing the ban on top AI chips to China into law."
+  ],
+  "plain_summary": "Tech stocks fell on a new chip-export law and the US strike on Cuba; no clear overreaction to buy and stock room is full, so no buys; one AMD warning.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: new chip-export law takes effect Jan 1, 2027 unless vetoed (Trump won't sign but will allow it), writing the ban on top AI chips to China into law."
+  ]
  }
 ]
