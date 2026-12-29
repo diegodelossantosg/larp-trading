@@ -3076,5 +3076,20 @@
   "plain_summary": "Chip stocks slipped again, probably still on the new US limits on selling chips to China; nothing clearly overdone and nothing important for our holdings, so no buys.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-29",
+  "time": "13:21",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD, WDC: Reports say new US law tightening AI chip exports to China took effect Dec 28; may cut China sales."
+  ],
+  "plain_summary": "Chip and crypto stocks slid again on a new China chip-export law and sector worries, not one-off scares, so no buys this hour.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD, WDC: Reports say new US law tightening AI chip exports to China took effect Dec 28; may cut China sales."
+  ]
  }
 ]
