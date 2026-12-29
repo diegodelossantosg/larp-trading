@@ -3091,5 +3091,21 @@
   "holdings_alerts": [
    "AMD, WDC: Reports say new US law tightening AI chip exports to China took effect Dec 28; may cut China sales."
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "time": "13:51",
+  "source": "news",
+  "dry_run": true,
+  "model": "claude-opus-5-6",
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: a new US law, reportedly effective Friday, would block its most advanced AI chip sales to China for at least 18 months."
+  ],
+  "plain_summary": "Chip stocks fell again on new China export limits; that is a real change, and our stock limit is nearly full, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: a new US law, reportedly effective Friday, would block its most advanced AI chip sales to China for at least 18 months."
+  ]
  }
 ]
