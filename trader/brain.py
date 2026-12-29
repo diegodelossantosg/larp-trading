@@ -16,6 +16,7 @@ log = logging.getLogger(__name__)
 
 # USD per million tokens (input, output, cache read, cache write) and per web search.
 PRICES = {
+    "claude-opus-5-6": (4.00, 20.00, 0.20, 5.00),
     "claude-opus-5-5": (4.00, 20.00, 0.20, 5.00),
     "claude-sonnet-5-5": (2.00, 10.00, 0.20, 2.50),
     "claude-fable-5-1": (10.00, 50.00, 0.25, 12.50),

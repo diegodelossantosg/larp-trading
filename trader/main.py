@@ -773,6 +773,7 @@ def news(cfg, broker: Broker, market: Market, dry_run: bool, force: bool = False
     }
     data, error = hunt_news(cfg, context)
     record = {"date": today, "time": datetime.now(ET).strftime("%H:%M"), "source": "news", "dry_run": dry_run,
+              "model": cfg.claude_model,
               "orders": [], "notes": []}
     if data is None:
         log.error("News Hunter failed: %s", error)
