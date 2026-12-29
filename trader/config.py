@@ -89,7 +89,7 @@ def load_config() -> Config:
         backend = "api" if os.environ.get("ANTHROPIC_API_KEY") else "subscription"
     if backend not in ("api", "subscription"):
         raise SystemExit("CLAUDE_BACKEND must be 'api' or 'subscription'")
-    default_model = "claude-opus-5-5" if backend == "api" else "opus"
+    default_model = "claude-opus-5-6"   # named in full: the "opus" alias means whatever the installed Claude Code knows
     return Config(
         anthropic_api_key=os.environ.get("ANTHROPIC_API_KEY", ""),
         claude_backend=backend,

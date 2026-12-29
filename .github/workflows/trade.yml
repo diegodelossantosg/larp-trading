@@ -64,7 +64,7 @@ jobs:
         with:
           node-version: "22"
       - name: Install Claude Code (used with a Claude subscription)
-        run: npm install -g @anthropic-ai/claude-code@2.1.296
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
 
       - name: Pick command
         id: cmd

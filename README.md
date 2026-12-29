@@ -119,7 +119,7 @@ python -m http.server -d docs 8000   # dashboard at http://localhost:8000
 - Alpaca paper trading and its market data and news: free.
 - Claude on your subscription: no extra charge. It uses Sonnet by default. Set the repository
   variable `CLAUDE_MODEL=opus` for deeper research, which uses more of your plan's limits.
-- Claude on API credit: one run per day on `claude-opus-5-5` with up to 10 web searches. This is
+- Claude on API credit: one run per day on `claude-opus-5-6` with up to 10 web searches. This is
   typically somewhere around $0.50–$2 per day, and the exact cost of each run shows on the
   dashboard. Use `CLAUDE_EFFORT=medium` or `MAX_WEB_SEARCHES=5` to spend less.
 - GitHub Actions and Pages: free for public repos.
