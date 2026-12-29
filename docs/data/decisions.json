@@ -3107,5 +3107,21 @@
   "holdings_alerts": [
    "AMD: a new US law, reportedly effective Friday, would block its most advanced AI chip sales to China for at least 18 months."
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "time": "14:52",
+  "source": "news",
+  "dry_run": false,
+  "model": "claude-opus-5-6",
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD: a US law blocking sales of advanced AI chips to China is expected to take effect January 1; Trump says he won't sign or veto it."
+  ],
+  "plain_summary": "Chip and crypto-related stocks fell again today, but I found no clear overreaction, and our stock limit is nearly full, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD: a US law blocking sales of advanced AI chips to China is expected to take effect January 1; Trump says he won't sign or veto it."
+  ]
  }
 ]
