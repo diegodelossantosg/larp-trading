@@ -3065,5 +3065,16 @@
   "plain_summary": "Chip stocks are still sliding on the new US limits on AI chip sales to China, and nothing looked like a safe overreaction to buy, so no ideas this hour.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-29",
+  "time": "12:20",
+  "source": "news",
+  "dry_run": false,
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Chip stocks slipped again, probably still on the new US limits on selling chips to China; nothing clearly overdone and nothing important for our holdings, so no buys.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
