@@ -3236,5 +3236,17 @@
   "holdings_alerts": [
    "AMD: a US law limiting advanced AI chip sales to China is expected to take effect January 1; the effect on AMD's sales is still unclear."
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "time": "14:13",
+  "source": "news",
+  "dry_run": false,
+  "model": "claude-opus-5-6",
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Stocks slipped about 1% today; the biggest drops were mostly risky, debt-heavy AI data-center companies, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
