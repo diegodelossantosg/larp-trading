@@ -1,18 +1,37 @@
 {
- "updated": "2026-12-22T10:21-05:00",
- "fills_seen": 31,
+ "updated": "2026-12-30T09:39-05:00",
+ "fills_seen": 33,
  "summary": {
-  "sales": 13,
-  "won": 6,
+  "sales": 14,
+  "won": 7,
   "lost": 7,
-  "total_pnl": 17.43,
-  "win_rate": 0.46,
-  "avg_win_pct": 5.31,
+  "total_pnl": 18.81,
+  "win_rate": 0.5,
+  "avg_win_pct": 4.76,
   "avg_loss_pct": -2.02,
   "best": "MU",
   "worst": "SPY"
  },
  "rows": [
+  {
+   "order_id": "1d485bce-6f76-4be5-a6ef-dd1344974b64",
+   "date": "2026-12-30",
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "bought": "2026-12-16",
+   "bought_by": "news",
+   "sold_by": "claude",
+   "days": 14,
+   "shares": 0.6172,
+   "avg_buy_price": 154.37,
+   "sell_price": 156.6,
+   "cost": 95.28,
+   "proceeds": 96.66,
+   "pnl": 1.38,
+   "pnl_pct": 1.45,
+   "full": true,
+   "vs_spy_pct": -4.67
+  },
   {
    "order_id": "beeaa059-1295-490f-b41f-c70a71d7b92c",
    "date": "2026-12-22",
@@ -20,7 +39,7 @@
    "name": "S&P 500",
    "bought": "2026-11-18",
    "bought_by": "claude",
-   "sold_by": "claude",
+   "sold_by": "news",
    "days": 34,
    "shares": 0.1396,
    "avg_buy_price": 725.03,
@@ -30,7 +49,7 @@
    "pnl": 0.42,
    "pnl_pct": 0.42,
    "full": false,
-   "vs_spy_pct": 0.36
+   "vs_spy_pct": 0.3
   },
   {
    "order_id": "8f37a635-d573-4bc8-b2d5-f6eda653c7b9",
