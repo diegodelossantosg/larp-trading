@@ -4,33 +4,33 @@
  "gauges": {
   "fear": {
    "title": "Fear (VIX)",
-   "display": "15.4",
-   "value": 15.43,
-   "change_5d": -1.96,
+   "display": "15.6",
+   "value": 15.55,
+   "change_5d": -1.45,
    "label": "normal",
    "source": "Cboe VIX"
   },
   "rates": {
    "title": "Bonds (rates)",
-   "display": "-0.5%",
-   "ief_return_20d_pct": -0.48,
+   "display": "+0.4%",
+   "ief_return_20d_pct": 0.45,
    "label": "stable",
    "source": "IEF 7-10y Treasury ETF, 20-day change"
   },
   "credit": {
    "title": "Credit stress",
-   "display": "+1.1%",
-   "hyg_vs_ief_20d_pct": 1.05,
-   "label": "relaxed",
+   "display": "+0.1%",
+   "hyg_vs_ief_20d_pct": 0.14,
+   "label": "normal",
    "source": "high-yield (HYG) vs Treasuries (IEF), 20 days"
   },
   "breadth": {
    "title": "ETFs in uptrend",
    "display": "30%",
    "above_200d_pct": 30,
-   "above_50d_pct": 32,
+   "above_50d_pct": 36,
    "label": "weak"
   }
  },
- "checked": "2026-12-29T14:42"
+ "checked": "2026-12-30T14:38"
 }
