@@ -75,8 +75,8 @@
   "amount": 102.25,
   "entry": 360.97,
   "spy_entry": 727.64,
-  "last": 350.54,
-  "spy_last": 732.245,
+  "last": 351.3,
+  "spy_last": 731.97,
   "open": true
  },
  {
@@ -86,8 +86,8 @@
   "amount": 101.62,
   "entry": 468.74,
   "spy_entry": 728.14,
-  "last": 476.41,
-  "spy_last": 732.245,
+  "last": 476.79,
+  "spy_last": 731.97,
   "open": true
  }
 ]
