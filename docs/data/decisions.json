@@ -3311,5 +3311,17 @@
   "holdings_alerts": [
    "AMD: a US law tightening exports of advanced AI chips to China is reported to take effect January 1, which could limit AMD's China sales."
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "time": "11:21",
+  "source": "news",
+  "dry_run": false,
+  "model": "claude-opus-5-6",
+  "orders": [],
+  "notes": [],
+  "plain_summary": "Airlines and cruise lines fell as Iran strike fears pushed oil up; strikes could come within days, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": []
  }
 ]
