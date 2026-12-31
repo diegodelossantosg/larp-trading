@@ -4,16 +4,16 @@
  "gauges": {
   "fear": {
    "title": "Fear (VIX)",
-   "display": "15.6",
-   "value": 15.55,
-   "change_5d": -1.45,
+   "display": "16.8",
+   "value": 16.82,
+   "change_5d": -0.53,
    "label": "normal",
    "source": "Cboe VIX"
   },
   "rates": {
    "title": "Bonds (rates)",
-   "display": "+0.4%",
-   "ief_return_20d_pct": 0.45,
+   "display": "-0.2%",
+   "ief_return_20d_pct": -0.23,
    "label": "stable",
    "source": "IEF 7-10y Treasury ETF, 20-day change"
   },
@@ -26,11 +26,11 @@
   },
   "breadth": {
    "title": "ETFs in uptrend",
-   "display": "30%",
-   "above_200d_pct": 30,
-   "above_50d_pct": 36,
+   "display": "28%",
+   "above_200d_pct": 28,
+   "above_50d_pct": 20,
    "label": "weak"
   }
  },
- "checked": "2026-12-30T14:38"
+ "checked": "2026-12-31T14:38"
 }
