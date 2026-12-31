@@ -3323,5 +3323,21 @@
   "plain_summary": "Airlines and cruise lines fell as Iran strike fears pushed oil up; strikes could come within days, so I bought nothing.",
   "ideas": [],
   "holdings_alerts": []
+ },
+ {
+  "date": "2026-12-31",
+  "time": "12:21",
+  "source": "news",
+  "dry_run": false,
+  "model": "claude-opus-5-6",
+  "orders": [],
+  "notes": [
+   "\u26a0\ufe0f AMD and WDC: a US law tightening AI chip sales to China is expected to take effect January 1; WDC fell about 5% Tuesday after it passed."
+  ],
+  "plain_summary": "Oil jumped on reports of possible Iran strikes, hurting airlines and cruise lines; higher fuel is a real cost, so I bought nothing.",
+  "ideas": [],
+  "holdings_alerts": [
+   "AMD and WDC: a US law tightening AI chip sales to China is expected to take effect January 1; WDC fell about 5% Tuesday after it passed."
+  ]
  }
 ]
